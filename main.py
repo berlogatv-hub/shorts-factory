@@ -11,16 +11,21 @@ from script_gen import ScriptGen
 from state import load_state, save_state
 
 
-def next_slot(times_msk, now_utc=None, min_lead_minutes: int = 10):
+def next_slot(times_msk, taken=None, now_utc=None, min_lead_minutes: int = 10):
+    taken = set(taken or ())
     now_utc = now_utc or datetime.now(timezone.utc)
     msk = timezone(timedelta(hours=3))
     local = now_utc.astimezone(msk)
-    for d in range(0, 4):
+    for d in range(0, 6):
         for t in sorted(times_msk):
             h, m = map(int, t.split(":"))
             cand = (local + timedelta(days=d)).replace(hour=h, minute=m, second=0, microsecond=0)
-            if cand >= local + timedelta(minutes=min_lead_minutes):
-                return cand.astimezone(timezone.utc)
+            if cand < local + timedelta(minutes=min_lead_minutes):
+                continue
+            stamp = cand.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            if stamp in taken:
+                continue
+            return cand.astimezone(timezone.utc)
     raise RuntimeError("Could not pick a publish slot")
 
 
@@ -83,7 +88,8 @@ def run(args) -> None:
 
         from upload import upload_video
 
-        slot = next_slot(cfg["publish"]["times_msk"])
+        taken = {p.get("publish_at") for p in state.get("posts", []) if p.get("publish_at")}
+        slot = next_slot(cfg["publish"]["times_msk"], taken)
         publish_at = slot.strftime("%Y-%m-%dT%H:%M:%SZ")
         video_id = upload_video(
             out_dir / "video.mp4",
