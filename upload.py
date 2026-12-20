@@ -6,7 +6,7 @@ import os
 import sys
 from pathlib import Path
 
-from src.config import ROOT
+from config import ROOT
 
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
 WEB_REDIRECT = "http://localhost:8765/"
@@ -144,4 +144,4 @@ if __name__ == "__main__":
     if "--auth" in sys.argv:
         auth_flow()
     else:
-        print("Usage: python -m src.upload --auth")
+        print("Usage: python upload.py --auth")

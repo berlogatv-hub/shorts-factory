@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from src.state import load_state, save_state
+from state import load_state, save_state
 
 
 def refresh_stats(state: dict | None = None) -> dict:
@@ -11,7 +11,7 @@ def refresh_stats(state: dict | None = None) -> dict:
         print("No uploaded videos yet — stats are empty.")
         return state
 
-    from src.upload import service
+    from upload import service
 
     svc = service()
     resp = svc.videos().list(part="statistics", id=",".join(ids)).execute()

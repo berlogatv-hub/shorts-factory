@@ -5,11 +5,11 @@ from datetime import datetime, timedelta, timezone
 
 import yaml
 
-from src.config import ROOT
+from config import ROOT
 
 
 def _load(name: str) -> dict:
-    with open(ROOT / "content" / name, encoding="utf-8") as f:
+    with open(ROOT / name, encoding="utf-8") as f:
         return yaml.safe_load(f)
 
 

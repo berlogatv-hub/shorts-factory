@@ -1,13 +1,14 @@
 from __future__ import annotations
 
 import json
+import random
 from pathlib import Path
 
-from src.captions import build_ass, chunk_words
-from src.music import make_music
-from src.util import ffmpeg_bin, probe_duration, run
-from src.visuals import STYLES, make_background
-from src.voice import synthesize
+from captions import build_ass, chunk_words
+from music import make_music
+from util import ffmpeg_bin, probe_duration, run
+from visuals import STYLES, make_background
+from voice import synthesize
 
 
 def align_beats(texts: list[str], words: list[dict], full_text: str, duration: float) -> list[tuple[float, float]]:

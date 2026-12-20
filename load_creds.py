@@ -3,7 +3,7 @@ import base64
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 
 for env, name in (("YT_CLIENT_SECRET", "client_secret.json"), ("YT_TOKEN", "token.json")):
     raw = (os.environ.get(env) or "").strip()

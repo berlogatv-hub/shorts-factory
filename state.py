@@ -2,9 +2,9 @@ from __future__ import annotations
 
 import json
 
-from src.config import ROOT
+from config import ROOT
 
-STATE_PATH = ROOT / "state" / "state.json"
+STATE_PATH = ROOT / "state.json"
 
 DEFAULT = {"jokes": {}, "recent_hooks": [], "recent_outros": [], "recent_adlibs": [], "posts": [], "stats": {}}
 

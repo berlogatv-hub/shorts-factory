@@ -5,10 +5,10 @@ import os
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from src.assemble import render
-from src.config import ROOT, load_config
-from src.script_gen import ScriptGen
-from src.state import load_state, save_state
+from assemble import render
+from config import ROOT, load_config
+from script_gen import ScriptGen
+from state import load_state, save_state
 
 
 def next_slot(times_msk, now_utc=None, min_lead_minutes: int = 10):
@@ -81,7 +81,7 @@ def run(args) -> None:
             save_state(state)
             continue
 
-        from src.upload import upload_video
+        from upload import upload_video
 
         slot = next_slot(cfg["publish"]["times_msk"])
         publish_at = slot.strftime("%Y-%m-%dT%H:%M:%SZ")
