@@ -1,8 +1,29 @@
 {
-  "jokes": {},
-  "recent_hooks": [],
-  "recent_outros": [],
-  "recent_adlibs": [],
-  "posts": [],
+  "jokes": {
+    "second": {
+      "count": 1,
+      "last": "2026-12-20T05:28:52+00:00"
+    }
+  },
+  "recent_hooks": [
+    "Here's your joke for today."
+  ],
+  "recent_outros": [
+    "If you laughed, hit like and come back tomorrow for another one."
+  ],
+  "recent_adlibs": [
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "You know what I mean. And they still say it's just a game."
+  ],
+  "posts": [
+    {
+      "joke_id": "second",
+      "title": "Second playthrough, same choices 😅 #shorts",
+      "video_id": "yr4Q7Ctjl0w",
+      "publish_at": "2026-12-20T06:00:00Z",
+      "created_at": "2026-12-20T05:28:55+00:00",
+      "duration": 21.37
+    }
+  ],
   "stats": {}
 }
