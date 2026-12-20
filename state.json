@@ -7,21 +7,28 @@
     "floor": {
       "count": 1,
       "last": "2026-12-20T06:44:32+00:00"
+    },
+    "lastgame": {
+      "count": 1,
+      "last": "2026-12-20T09:29:50+00:00"
     }
   },
   "recent_hooks": [
     "Here's your joke for today.",
-    "Ah, the classics."
+    "Ah, the classics.",
+    "You know what annoys me most in games?"
   ],
   "recent_outros": [
     "If you laughed, hit like and come back tomorrow for another one.",
-    "Subscribe — there's something new here every single day."
+    "Subscribe — there's something new here every single day.",
+    "Come back tomorrow — it gets even funnier, I promise."
   ],
   "recent_adlibs": [
     "Absolute classic. Sound familiar, right? Yeah, thought so.",
     "You know what I mean. And they still say it's just a game.",
     "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Nothing ever changes. And that's not even the worst part of it."
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing."
   ],
   "posts": [
     {
@@ -39,6 +46,14 @@
       "publish_at": "2026-12-20T10:00:00Z",
       "created_at": "2026-12-20T06:44:36+00:00",
       "duration": 20.57
+    },
+    {
+      "joke_id": "lastgame",
+      "title": "'One last match and I'm going to bed' 🎮 #shorts",
+      "video_id": "I9wTw8pcD10",
+      "publish_at": "2026-12-20T10:00:00Z",
+      "created_at": "2026-12-20T09:29:54+00:00",
+      "duration": 19.23
     }
   ],
   "stats": {}
