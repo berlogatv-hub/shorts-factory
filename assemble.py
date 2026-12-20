@@ -5,6 +5,7 @@ import random
 from pathlib import Path
 
 from captions import build_ass, chunk_words
+from config import ROOT
 from music import make_music
 from util import ffmpeg_bin, probe_duration, run
 from visuals import STYLES, make_background
@@ -40,6 +41,40 @@ def align_beats(texts: list[str], words: list[dict], full_text: str, duration: f
 
     bounds = starts + [max(duration, starts[-1] + 0.2)]
     return [(bounds[i], bounds[i + 1]) for i in range(len(texts))]
+
+
+def video_clips() -> list[Path]:
+    """Gameplay clips from the project root: bg1.mp4, bg2.mp4, ..."""
+    clips: list[Path] = []
+    for ext in ("mp4", "mov", "webm", "mkv", "m4v"):
+        clips += sorted(ROOT.glob(f"bg*.{ext}"))
+    return clips
+
+
+def make_video_background(clips, work: Path, total: float, W: int, H: int, FPS: int, seed: int) -> Path:
+    """Cuts a random gameplay clip into a WxH background video of length total (looped, muted)."""
+    rng = random.Random(seed)
+    clip = rng.choice(clips)
+    offset = 0.0
+    try:
+        dur = probe_duration(clip)
+        if dur > 15:
+            offset = rng.uniform(0.0, dur - 10.0)
+    except Exception:
+        pass
+    out = work / "bg.mp4"
+    cmd = [ffmpeg_bin(), "-y", "-hide_banner", "-loglevel", "error", "-stream_loop", "-1"]
+    if offset > 0:
+        cmd += ["-ss", f"{offset:.2f}"]
+    cmd += [
+        "-i", str(clip),
+        "-t", f"{total:.3f}",
+        "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},format=yuv420p,setsar=1",
+        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        str(out),
+    ]
+    run(cmd, cwd=work)
+    return out
 
 
 def render(script: dict, cfg: dict, out_dir, seed: int | None = None) -> dict:
@@ -83,11 +118,17 @@ def render(script: dict, cfg: dict, out_dir, seed: int | None = None) -> dict:
         frames[-1] = 1
     total = sum(frames) / FPS
 
-    warm = [k for k in STYLES if k in ("arcade", "sunset")]
-    for i, (sg, n) in enumerate(zip(segs, frames)):
-        pool = warm if sg["role"] == "punch" else list(STYLES)
-        style = rng.choice(pool)
-        make_background(style, seed + i * 7919, (W * 2, H * 2)).save(work / f"bg{i}.png")
+    clips = video_clips()
+    video_bg = bool(clips)
+
+    if video_bg:
+        make_video_background(clips, work, total, W, H, FPS, seed)
+    else:
+        warm = [k for k in STYLES if k in ("arcade", "sunset")]
+        for i, (sg, n) in enumerate(zip(segs, frames)):
+            pool = warm if sg["role"] == "punch" else list(STYLES)
+            style = rng.choice(pool)
+            make_background(style, seed + i * 7919, (W * 2, H * 2)).save(work / f"bg{i}.png")
 
     chunks = chunk_words(
         words,
@@ -106,29 +147,36 @@ def render(script: dict, cfg: dict, out_dir, seed: int | None = None) -> dict:
         make_music(work / "music.wav", total, seed=seed)
 
     cmd = [ffmpeg_bin(), "-y", "-hide_banner", "-loglevel", "error"]
-    for i in range(len(segs)):
-        cmd += ["-i", f"bg{i}.png"]
-    cmd += ["-i", "voice.mp3"]
-    if music_on:
-        cmd += ["-i", "music.wav"]
+    chains: list[str] = []
 
-    chains = []
-    for i, n in enumerate(frames):
-        d = n / FPS
-        inc = 0.10 / max(1, n)
-        z = f"1+{inc:.6f}*on" if i % 2 == 0 else f"1.10-{inc:.6f}*on"
-        chains.append(
-            f"[{i}:v]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-            f":d={n}:s={W}x{H}:fps={FPS},"
-            f"fade=t=in:st=0:d=0.25,"
-            f"fade=t=out:st={max(0.0, d - 0.25):.3f}:d=0.25,"
-            f"format=yuv420p,setsar=1[v{i}]"
-        )
-    v_in = "".join(f"[v{i}]" for i in range(len(segs)))
-    chains.append(f"{v_in}concat=n={len(segs)}:v=1:a=0[vcat]")
-    chains.append("[vcat]ass=subs.ass[vout]")
+    if video_bg:
+        cmd += ["-i", "bg.mp4", "-i", "voice.mp3"]
+        if music_on:
+            cmd += ["-i", "music.wav"]
+        chains.append("[0:v]fade=t=in:st=0:d=0.25,ass=subs.ass[vout]")
+        voice_idx = 1
+    else:
+        for i in range(len(segs)):
+            cmd += ["-i", f"bg{i}.png"]
+        cmd += ["-i", "voice.mp3"]
+        if music_on:
+            cmd += ["-i", "music.wav"]
+        for i, n in enumerate(frames):
+            d = n / FPS
+            inc = 0.10 / max(1, n)
+            z = f"1+{inc:.6f}*on" if i % 2 == 0 else f"1.10-{inc:.6f}*on"
+            chains.append(
+                f"[{i}:v]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                f":d={n}:s={W}x{H}:fps={FPS},"
+                f"fade=t=in:st=0:d=0.25,"
+                f"fade=t=out:st={max(0.0, d - 0.25):.3f}:d=0.25,"
+                f"format=yuv420p,setsar=1[v{i}]"
+            )
+        v_in = "".join(f"[v{i}]" for i in range(len(segs)))
+        chains.append(f"{v_in}concat=n={len(segs)}:v=1:a=0[vcat]")
+        chains.append("[vcat]ass=subs.ass[vout]")
+        voice_idx = len(segs)
 
-    voice_idx = len(segs)
     chains.append(f"[{voice_idx}:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[voc]")
     if music_on:
         chains.append(f"[{voice_idx + 1}:a]volume={V.get('music_volume_db', -22)}dB,atrim=0:{total:.3f},asetpts=N/SR/TB[mus]")
@@ -153,6 +201,7 @@ def render(script: dict, cfg: dict, out_dir, seed: int | None = None) -> dict:
         "duration": round(total, 2),
         "joke_id": script.get("joke_id"),
         "title": script.get("title"),
+        "background": "video" if video_bg else "neon",
         "segments": [{"role": s["role"], "start": round(s["start"], 2), "end": round(s["end"], 2)} for s in segs],
         "words": len(words),
         "chunks": len(chunks),
