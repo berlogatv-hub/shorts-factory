@@ -20,9 +20,9 @@ video:
   subtitle_max_words: 4
 
 content:
-  cooldown_days: 14
+  cooldown_days: 8
   hook_memory: 8
 
 publish:
-  times_msk: ["09:00", "19:00"]
+  times_msk: ["09:00", "13:00", "17:00", "21:00"]
   category_id: "20"
