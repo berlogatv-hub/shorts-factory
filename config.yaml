@@ -1,0 +1,28 @@
+# ============================================================
+#  ENGLISH SHORTS FACTORY — "Gaming Funnies"
+# ============================================================
+
+channel:
+  banner: "★ GAMING FUNNIES ★"
+
+voice:
+  name: en-US-AndrewNeural       # casual male. Alternatives: en-US-GuyNeural, en-US-BrianNeural, en-US-AvaNeural (female)
+  rate: "-6%"                    # speaking speed
+  pitch: "+0Hz"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  music: true                    # quiet background pad (synthesized in code, free)
+  music_volume_db: -22
+  subtitle_max_chars: 18         # characters per caption card
+  subtitle_max_words: 4
+
+content:
+  cooldown_days: 14              # a joke is not repeated for N days
+  hook_memory: 8                 # how many recent hooks to avoid reusing
+
+publish:
+  times_msk: ["09:00", "19:00"]  # publish slots, Moscow time (2 videos a day)
+  category_id: "20"              # 20 = Gaming
