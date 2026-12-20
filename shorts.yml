@@ -1,0 +1,66 @@
+name: shorts-factory
+
+on:
+  schedule:
+    - cron: "0 5 * * *"    # 08:00 MSK — video #1
+    - cron: "0 15 * * *"   # 18:00 MSK — video #2
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-factory
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Dependencies
+        run: pip install -q -r requirements.txt
+
+      - name: Secrets
+        env:
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: python scripts/load_creds.py
+
+      - name: Video of the day
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: python -m src.main --count 1
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "shorts-factory"
+          git config user.email "shorts-factory@users.noreply.github.com"
+          git add state/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m "state: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
+
+      - name: Debug video (on failure)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-debug
+          path: out/**/video.mp4
+          retention-days: 3
+          if-no-files-found: ignore

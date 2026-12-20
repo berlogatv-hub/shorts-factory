@@ -1,0 +1,42 @@
+name: shorts-stats
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # every Monday 09:00 MSK
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -q -r requirements.txt
+
+      - name: Secrets
+        env:
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: python scripts/load_creds.py
+
+      - name: Pull stats
+        run: python -m src.stats
+
+      - name: Save state
+        run: |
+          git config user.name "shorts-factory"
+          git config user.email "shorts-factory@users.noreply.github.com"
+          git add state/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m "stats: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi

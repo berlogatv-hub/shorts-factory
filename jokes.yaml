@@ -1,0 +1,218 @@
+# Joke bank (English). Fields: id / tag / title / setup / punch
+
+jokes:
+  - id: ping
+    tag: Lag
+    title: "When your ping hits 900 but you still believe in victory 🎮 #shorts"
+    setup: "You're in a ranked match, everything's going to plan. Your team is listening, your aim is on point, you're in the zone."
+    punch: "And then your ping jumps to nine hundred. Congrats, you're not a player anymore, you're a slideshow."
+
+  - id: team
+    tag: Teammates
+    title: "There's always a god on your team... just not on yours 🎮 #shorts"
+    setup: "There's always one player on your team who plays like a god, and one who plays like it's their very first day."
+    punch: "Bad news: the god is usually on the other team."
+
+  - id: save
+    tag: Real life
+    title: "Why isn't there a save button in real life? 😅 #shorts"
+    setup: "Growing up, you had one button that solved everything — save."
+    punch: "So why hasn't real life added one yet?"
+
+  - id: boss
+    tag: Bosses
+    title: "Prepared for the boss for 3 hours... one-shot 😅 #shorts"
+    setup: "You spent three hours preparing for the boss. You learned every attack, you built the perfect loadout."
+    punch: "And he one-shots you because you forgot to press one button."
+
+  - id: tutorial
+    tag: Tutorials
+    title: "'Tutorial' is the most honest word in gaming 😂 #shorts"
+    setup: "The most honest word any game ever says is tutorial."
+    punch: "And then the first mission hits: yeah, you've got this, go ahead."
+
+  - id: inventory
+    tag: Inventory
+    title: "The law of every game inventory 📦 #shorts"
+    setup: "Every game's inventory follows one law."
+    punch: "Space runs out exactly when you find something you really need."
+
+  - id: noob
+    tag: Experience
+    title: "Five years of experience vs a total newbie 🎮 #shorts"
+    setup: "You've been playing this game for five years."
+    punch: "And the guy who literally just installed it still beat you."
+
+  - id: story
+    tag: Story
+    title: "'I play for the story' — sure you do 😅 #shorts"
+    setup: "You say you play for the story."
+    punch: "So why do you hit skip on every single cutscene?"
+
+  - id: fear
+    tag: Teammates
+    title: "The scariest monster in an online game is your teammate 😂 #shorts"
+    setup: "Some games have monsters that scare you."
+    punch: "Others have teammates that scare you with what they're about to type."
+
+  - id: bot
+    tag: Bots
+    title: "How to tell your teammate is a bot 🤖 #shorts"
+    setup: "If a teammate is totally silent and walks in weird lines, that's a bot."
+    punch: "And somehow he's still better than you."
+
+  - id: shelf
+    tag: Nostalgia
+    title: "The 'later' shelf every gamer has 🎮 #shorts"
+    setup: "Every one of us had that one game we put on the shelf for later."
+    punch: "The shelf turned into a wall, and later never came."
+
+  - id: balance
+    tag: Patches
+    title: "'We made a small balance adjustment' 😭 #shorts"
+    setup: "The devs dropped a patch that says: we made a small balance adjustment."
+    punch: "Your favorite gun got nerfed into why does this thing even exist."
+
+  - id: mom
+    tag: Family
+    title: "Mom walks in during the loudest cutscene 😅 #shorts"
+    setup: "Mom walks in exactly during the loudest cutscene in the game."
+    punch: "And there's no way to explain that you're not even part of what's happening."
+
+  - id: lastgame
+    tag: Late nights
+    title: "'One last match and I'm going to bed' 🎮 #shorts"
+    setup: "One last match and I'm going to bed is the biggest lie you tell yourself."
+    punch: "And the best reply from a teammate: yeah, I said that too."
+
+  - id: loading
+    tag: Loading screens
+    title: "The scariest screen in gaming isn't the boss 😱 #shorts"
+    setup: "The scariest thing in games is not the boss and not the traps."
+    punch: "It's the loading screen message: save your game, low disk space."
+
+  - id: second
+    tag: Choices
+    title: "Second playthrough, same choices 😅 #shorts"
+    setup: "You start a second playthrough and swear this time it'll be different."
+    punch: "Ten minutes in, you make the exact same choices as before."
+
+  - id: pingschool
+    tag: Lag
+    title: "They taught you ping in school, and it's still 900 🎮 #shorts"
+    setup: "They explained what ping is back in school."
+    punch: "And you still don't get why it's nine hundred when the router is two feet away."
+
+  - id: skins
+    tag: Skins
+    title: "'I won't buy skins,' said everyone ever 😂 #shorts"
+    setup: "You promised yourself you wouldn't buy skins in this game."
+    punch: "You now own forty-seven skins and you're eyeing one more."
+
+  - id: rank
+    tag: Ranked
+    title: "Hopped into ranked 'just to warm up' 🎮 #shorts"
+    setup: "You hopped into ranked just to warm up."
+    punch: "You couldn't leave, but you did learn some new words."
+
+  - id: floor
+    tag: Shooters
+    title: "Why does everyone look at the floor in shooters? 😅 #shorts"
+    setup: "There's one weird pattern in every first-person shooter."
+    punch: "You always look at the floor exactly when you get shot."
+
+  - id: chat
+    tag: Chat
+    title: "The most toxic place online isn't social media 😂 #shorts"
+    setup: "The most toxic place on the internet is not social media."
+    punch: "It's your team chat after a lost round."
+
+  - id: rpg
+    tag: RPG
+    title: "Half an hour choosing: kill or spare 😅 #shorts"
+    setup: "Every RPG hands you a choice: kill or spare."
+    punch: "And you sit there for half an hour because you're scared of upsetting a fictional character."
+
+  - id: puzzle
+    tag: Puzzles
+    title: "The answer is always behind the door you already passed 🎮 #shorts"
+    setup: "Every puzzle game works the same way."
+    punch: "You stare at a wall for two hours, and the answer is behind the door you walked through at the very start."
+
+  - id: stream
+    tag: Streams
+    title: "'I'd play it just like that.' You wouldn't 😂 #shorts"
+    setup: "You watch a stream and think: I'd play it just like that."
+    punch: "One minute into your own game: nope."
+
+  - id: music
+    tag: Music
+    title: "The game you remember by its main theme 🎵 #shorts"
+    setup: "Some games you don't remember for the story."
+    punch: "You remember them for the main theme that still plays in your head while you do the dishes."
+
+  - id: god
+    tag: Real life
+    title: "A god in-game, can't find socks in the morning 😂 #shorts"
+    setup: "In the game you're a god deciding the fate of the world."
+    punch: "In the morning you wake up and can't find your socks."
+
+  - id: friend
+    tag: Friends
+    title: "The best gaming friend is the one who doesn't scream 🎧 #shorts"
+    setup: "Your best friend in an online game is the one who doesn't scream in voice chat."
+    punch: "You don't have one yet, but you keep looking."
+
+  - id: download
+    tag: Downloads
+    title: "Downloaded the new one... and here we go 😭 #shorts"
+    setup: "You downloaded the new installment of your favorite game."
+    punch: "Twenty gigs of download, three hours of updates, and at the end: not enough disk space."
+
+  - id: ammo
+    tag: Horror
+    title: "Tons of ammo? Something's about to scare you 🎮 #shorts"
+    setup: "Everyone knows the rule: if a game hands you tons of ammo, you're about to get scared."
+    punch: "And if you find a ton of medkits, you feel calm and somehow sad."
+
+  - id: childhood
+    tag: Nostalgia
+    title: "The childhood game you never finished 😅 #shorts"
+    setup: "Remember that game from your childhood you could never beat?"
+    punch: "You think you've grown up, but it's still sitting in your head."
+
+  - id: rule
+    tag: Online
+    title: "The unwritten rule of every online game 😂 #shorts"
+    setup: "Every online game has one unwritten rule."
+    punch: "If a teammate says I'm gonna carry, that's exactly who you'll be carrying."
+
+  - id: advice
+    tag: Experience
+    title: "'Just play for fun' — thanks, it left years ago 😅 #shorts"
+    setup: "Someone gave you advice: just play for fun."
+    punch: "Fun packed its bags three years ago."
+
+  - id: fivemin
+    tag: Time
+    title: "Launched the game 'for five minutes' 🎮 #shorts"
+    setup: "You launched the game for five minutes."
+    punch: "You open your eyes — it's dark outside and you have work in the morning."
+
+  - id: headset
+    tag: Atmosphere
+    title: "Put on headphones for the atmosphere... 🎧 #shorts"
+    setup: "You put on headphones to get fully immersed."
+    punch: "And all you hear is your neighbor drilling."
+
+  - id: sleep
+    tag: Strategy
+    title: "The perfect strategy comes in your sleep 😴 #shorts"
+    setup: "The perfect strategy comes to you in your sleep."
+    punch: "Right about when you've already lost."
+
+  - id: luck
+    tag: Luck
+    title: "Luck in games is a myth. So why isn't it on my side? 🎮 #shorts"
+    setup: "Luck in games is a myth."
+    punch: "So why is it always on the side of the guy with the better gun?"
