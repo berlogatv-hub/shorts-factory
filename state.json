@@ -19,6 +19,10 @@
     "save": {
       "count": 1,
       "last": "2026-12-20T17:26:04+00:00"
+    },
+    "loading": {
+      "count": 1,
+      "last": "2026-12-21T06:28:29+00:00"
     }
   },
   "recent_hooks": [
@@ -26,23 +30,25 @@
     "Ah, the classics.",
     "You know what annoys me most in games?",
     "We've all been there, right?",
-    "Listen, you're gonna nod at this one."
+    "Listen, you're gonna nod at this one.",
+    "This is why I love games."
   ],
   "recent_outros": [
     "If you laughed, hit like and come back tomorrow for another one.",
     "Subscribe — there's something new here every single day.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Go on, familiar? Tell me your version in the comments.",
-    "Like, subscribe, and I'll tell you the next one tomorrow."
+    "Like, subscribe, and I'll tell you the next one tomorrow.",
+    "Tell me your version in the comments, I'll read them."
   ],
   "recent_adlibs": [
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Nothing ever changes. And that's not even the worst part of it.",
     "That's how it goes. Funny, isn't it? And yet we keep playing.",
     "Funny and sad at the same time. You know exactly what I mean.",
     "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "Painfully real. That's just how it goes, every single time.",
-    "Well, that's just how it goes. Every single time, no exceptions."
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so."
   ],
   "posts": [
     {
@@ -84,7 +90,58 @@
       "publish_at": "2026-12-20T18:00:00Z",
       "created_at": "2026-12-20T17:26:07+00:00",
       "duration": 20.97
+    },
+    {
+      "joke_id": "loading",
+      "title": "The scariest screen in gaming isn't the boss 😱 #shorts",
+      "video_id": "F_bgcWCKtqw",
+      "publish_at": "2026-12-21T10:00:00Z",
+      "created_at": "2026-12-21T06:28:33+00:00",
+      "duration": 22.67
     }
   ],
-  "stats": {}
+  "stats": {
+    "yr4Q7Ctjl0w": {
+      "views": 719,
+      "likes": 4,
+      "comments": 0,
+      "joke_id": "second",
+      "title": "Second playthrough, same choices 😅 #shorts"
+    },
+    "Hg93WMhMGuE": {
+      "views": 740,
+      "likes": 8,
+      "comments": 0,
+      "joke_id": "floor",
+      "title": "Why does everyone look at the floor in shooters? 😅 #shorts"
+    },
+    "I9wTw8pcD10": {
+      "views": 873,
+      "likes": 5,
+      "comments": 0,
+      "joke_id": "lastgame",
+      "title": "'One last match and I'm going to bed' 🎮 #shorts"
+    },
+    "l1GX9_tWn_k": {
+      "views": 688,
+      "likes": 4,
+      "comments": 0,
+      "joke_id": "download",
+      "title": "Downloaded the new one... and here we go 😭 #shorts"
+    },
+    "g_tgKycJJ_A": {
+      "views": 375,
+      "likes": 5,
+      "comments": 0,
+      "joke_id": "save",
+      "title": "Why isn't there a save button in real life? 😅 #shorts"
+    },
+    "F_bgcWCKtqw": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "joke_id": "loading",
+      "title": "The scariest screen in gaming isn't the boss 😱 #shorts"
+    }
+  }
 }
