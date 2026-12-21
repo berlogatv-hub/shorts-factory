@@ -23,6 +23,10 @@
     "loading": {
       "count": 1,
       "last": "2026-12-21T06:28:29+00:00"
+    },
+    "tutorial": {
+      "count": 1,
+      "last": "2026-12-21T10:25:56+00:00"
     }
   },
   "recent_hooks": [
@@ -31,24 +35,25 @@
     "You know what annoys me most in games?",
     "We've all been there, right?",
     "Listen, you're gonna nod at this one.",
-    "This is why I love games."
+    "This is why I love games.",
+    "Here's the thing."
   ],
   "recent_outros": [
-    "If you laughed, hit like and come back tomorrow for another one.",
     "Subscribe — there's something new here every single day.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Go on, familiar? Tell me your version in the comments.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
-    "Tell me your version in the comments, I'll read them."
+    "Tell me your version in the comments, I'll read them.",
+    "That's how it is. Swing by again tomorrow, same time."
   ],
   "recent_adlibs": [
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "Funny and sad at the same time. You know exactly what I mean.",
     "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "Painfully real. That's just how it goes, every single time.",
     "Well, that's just how it goes. Every single time, no exceptions.",
     "Good luck playing after that. Funny and sad at the same time, honestly.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so."
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "You know what I mean. And they still say it's just a game.",
+    "And it happens every single time. Absolute classic. Every single time."
   ],
   "posts": [
     {
@@ -98,11 +103,19 @@
       "publish_at": "2026-12-21T10:00:00Z",
       "created_at": "2026-12-21T06:28:33+00:00",
       "duration": 22.67
+    },
+    {
+      "joke_id": "tutorial",
+      "title": "'Tutorial' is the most honest word in gaming 😂 #shorts",
+      "video_id": "UdqVJGm5ZAY",
+      "publish_at": "2026-12-21T14:00:00Z",
+      "created_at": "2026-12-21T10:25:58+00:00",
+      "duration": 21.57
     }
   ],
   "stats": {
     "yr4Q7Ctjl0w": {
-      "views": 719,
+      "views": 720,
       "likes": 4,
       "comments": 0,
       "joke_id": "second",
@@ -130,18 +143,25 @@
       "title": "Downloaded the new one... and here we go 😭 #shorts"
     },
     "g_tgKycJJ_A": {
-      "views": 375,
+      "views": 379,
       "likes": 5,
       "comments": 0,
       "joke_id": "save",
       "title": "Why isn't there a save button in real life? 😅 #shorts"
     },
     "F_bgcWCKtqw": {
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "joke_id": "loading",
       "title": "The scariest screen in gaming isn't the boss 😱 #shorts"
+    },
+    "UdqVJGm5ZAY": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "joke_id": "tutorial",
+      "title": "'Tutorial' is the most honest word in gaming 😂 #shorts"
     }
   }
 }
