@@ -35,10 +35,25 @@
     "rank": {
       "count": 1,
       "last": "2026-12-21T17:13:47+00:00"
+    },
+    "balance": {
+      "count": 1,
+      "last": "2026-12-22T00:02:58+00:00"
+    },
+    "boss": {
+      "count": 1,
+      "last": "2026-12-22T00:02:58+00:00"
+    },
+    "stream": {
+      "count": 1,
+      "last": "2026-12-22T00:02:58+00:00"
+    },
+    "rpg": {
+      "count": 1,
+      "last": "2026-12-22T00:02:58+00:00"
     }
   },
   "recent_hooks": [
-    "Here's your joke for today.",
     "Ah, the classics.",
     "You know what annoys me most in games?",
     "We've all been there, right?",
@@ -46,24 +61,25 @@
     "This is why I love games.",
     "Here's the thing.",
     "Here's a quick one.",
-    "This is literally me."
+    "This is literally me.",
+    "Gaming funny, coming right up."
   ],
   "recent_outros": [
-    "Go on, familiar? Tell me your version in the comments.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Tell me your version in the comments, I'll read them.",
     "That's how it is. Swing by again tomorrow, same time.",
     "Subscribe — there's something new here every single day.",
-    "Funny? Hit the heart. Not funny? Still come back tomorrow."
+    "Funny? Hit the heart. Not funny? Still come back tomorrow.",
+    "If you laughed, hit like and come back tomorrow for another one."
   ],
   "recent_adlibs": [
-    "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "You know what I mean. And they still say it's just a game.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "Nothing ever changes. And that's not even the worst part of it.",
     "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "Good luck playing after that. Funny and sad at the same time, honestly."
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "Painfully real. That's just how it goes, every single time.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "Funny and sad at the same time. You know exactly what I mean."
   ],
   "posts": [
     {
@@ -137,6 +153,14 @@
       "publish_at": "2026-12-22T06:00:00Z",
       "created_at": "2026-12-21T17:13:50+00:00",
       "duration": 20.63
+    },
+    {
+      "joke_id": "balance+boss+stream+rpg",
+      "title": "'We made a small balance adjustment' 😭 #shorts",
+      "video_id": "2e4eivw42QI",
+      "publish_at": "2026-12-22T10:00:00Z",
+      "created_at": "2026-12-22T00:03:02+00:00",
+      "duration": 59.53
     }
   ],
   "stats": {
@@ -203,5 +227,10 @@
       "joke_id": "rank",
       "title": "Hopped into ranked 'just to warm up' 🎮 #shorts"
     }
-  }
+  },
+  "recent_transitions": [
+    "One more.",
+    "Here's one more.",
+    "And another one."
+  ]
 }
