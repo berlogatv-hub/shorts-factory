@@ -67,10 +67,29 @@
     "god": {
       "count": 1,
       "last": "2026-12-22T06:20:26+00:00"
+    },
+    "chat": {
+      "count": 1,
+      "last": "2026-12-22T10:21:05+00:00"
+    },
+    "pingschool": {
+      "count": 1,
+      "last": "2026-12-22T10:21:05+00:00"
+    },
+    "rule": {
+      "count": 1,
+      "last": "2026-12-22T10:21:05+00:00"
+    },
+    "bot": {
+      "count": 1,
+      "last": "2026-12-22T10:21:05+00:00"
+    },
+    "puzzle": {
+      "count": 1,
+      "last": "2026-12-22T10:21:05+00:00"
     }
   },
   "recent_hooks": [
-    "You know what annoys me most in games?",
     "We've all been there, right?",
     "Listen, you're gonna nod at this one.",
     "This is why I love games.",
@@ -78,24 +97,25 @@
     "Here's a quick one.",
     "This is literally me.",
     "Gaming funny, coming right up.",
-    "Go on, admit it."
+    "Go on, admit it.",
+    "Come in, have a listen."
   ],
   "recent_outros": [
-    "Tell me your version in the comments, I'll read them.",
     "That's how it is. Swing by again tomorrow, same time.",
     "Subscribe — there's something new here every single day.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "If you laughed, hit like and come back tomorrow for another one.",
-    "Come back tomorrow — it gets even funnier, I promise."
+    "Come back tomorrow — it gets even funnier, I promise.",
+    "Go on, familiar? Tell me your version in the comments."
   ],
   "recent_adlibs": [
-    "Painfully real. That's just how it goes, every single time.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Funny and sad at the same time. You know exactly what I mean.",
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "And it happens every single time. Absolute classic. Every single time.",
     "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "And that's not even the worst part. But you already know how it ends."
+    "And that's not even the worst part. But you already know how it ends.",
+    "Painfully real. That's just how it goes, every single time.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "You know what I mean. And they still say it's just a game."
   ],
   "posts": [
     {
@@ -185,6 +205,14 @@
       "publish_at": "2026-12-22T14:00:00Z",
       "created_at": "2026-12-22T06:20:30+00:00",
       "duration": 56.9
+    },
+    {
+      "joke_id": "chat+pingschool+rule+bot+puzzle",
+      "title": "The most toxic place online isn't social media 😂 #shorts",
+      "video_id": "T1CoXflBe38",
+      "publish_at": "2026-12-22T18:00:00Z",
+      "created_at": "2026-12-22T10:21:08+00:00",
+      "duration": 69.1
     }
   ],
   "stats": {
@@ -253,10 +281,10 @@
     }
   },
   "recent_transitions": [
-    "Here's one more.",
-    "And another one.",
-    "Moving on.",
-    "And here's a familiar one.",
-    "Now about something else."
+    "Now about something else.",
+    "And here's another one.",
+    "Okay, next one.",
+    "Now, second story.",
+    "Alright, one more."
   ]
 }
