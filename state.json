@@ -103,10 +103,29 @@
     "sleep": {
       "count": 1,
       "last": "2026-12-22T13:36:39+00:00"
+    },
+    "advice": {
+      "count": 1,
+      "last": "2026-12-22T17:17:45+00:00"
+    },
+    "luck": {
+      "count": 1,
+      "last": "2026-12-22T17:17:45+00:00"
+    },
+    "fear": {
+      "count": 1,
+      "last": "2026-12-22T17:17:45+00:00"
+    },
+    "childhood": {
+      "count": 1,
+      "last": "2026-12-22T17:17:45+00:00"
+    },
+    "noob": {
+      "count": 1,
+      "last": "2026-12-22T17:17:45+00:00"
     }
   },
   "recent_hooks": [
-    "Listen, you're gonna nod at this one.",
     "This is why I love games.",
     "Here's the thing.",
     "Here's a quick one.",
@@ -114,24 +133,25 @@
     "Gaming funny, coming right up.",
     "Go on, admit it.",
     "Come in, have a listen.",
-    "This one's painfully real."
+    "This one's painfully real.",
+    "We've all been there, right?"
   ],
   "recent_outros": [
-    "Subscribe — there's something new here every single day.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "If you laughed, hit like and come back tomorrow for another one.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Go on, familiar? Tell me your version in the comments.",
-    "Hit like if that's ever been you, and come back tomorrow."
+    "Hit like if that's ever been you, and come back tomorrow.",
+    "Like, subscribe, and I'll tell you the next one tomorrow."
   ],
   "recent_adlibs": [
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "You know what I mean. And they still say it's just a game.",
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "And that's not even the worst part. But you already know how it ends.",
-    "And it happens every single time. Absolute classic. Every single time."
+    "And it happens every single time. Absolute classic. Every single time.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "Painfully real. That's just how it goes, every single time.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "You know what I mean. And they still say it's just a game."
   ],
   "posts": [
     {
@@ -237,6 +257,14 @@
       "publish_at": "2026-12-23T06:00:00Z",
       "created_at": "2026-12-22T13:36:42+00:00",
       "duration": 60.37
+    },
+    {
+      "joke_id": "advice+luck+fear+childhood+noob",
+      "title": "'Just play for fun' — thanks, it left years ago 😅 #shorts",
+      "video_id": "1g23lz7v2qI",
+      "publish_at": "2026-12-23T10:00:00Z",
+      "created_at": "2026-12-22T17:17:49+00:00",
+      "duration": 61.77
     }
   ],
   "stats": {
@@ -305,10 +333,10 @@
     }
   },
   "recent_transitions": [
+    "And here's something else.",
     "Now, second story.",
+    "Next up.",
     "Alright, one more.",
-    "Here's one more.",
-    "One more.",
-    "And here's something else."
+    "Here's one more."
   ]
 }
