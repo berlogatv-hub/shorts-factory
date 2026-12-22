@@ -20,8 +20,10 @@ video:
   subtitle_max_words: 4
 
 content:
-  cooldown_days: 8
+  cooldown_days: 3
   hook_memory: 8
+  target_words: 155
+  max_jokes: 6
 
 publish:
   times_msk: ["09:00", "13:00", "17:00", "21:00"]
