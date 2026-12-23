@@ -1,16 +1,16 @@
 {
   "jokes": {
     "second": {
-      "count": 1,
-      "last": "2026-12-20T05:28:52+00:00"
+      "count": 2,
+      "last": "2026-12-23T10:20:51+00:00"
     },
     "floor": {
-      "count": 1,
-      "last": "2026-12-20T06:44:32+00:00"
+      "count": 2,
+      "last": "2026-12-23T10:20:51+00:00"
     },
     "lastgame": {
-      "count": 1,
-      "last": "2026-12-20T09:29:50+00:00"
+      "count": 2,
+      "last": "2026-12-23T10:20:51+00:00"
     },
     "download": {
       "count": 1,
@@ -139,10 +139,13 @@
     "headset": {
       "count": 1,
       "last": "2026-12-23T06:19:34+00:00"
+    },
+    "story": {
+      "count": 1,
+      "last": "2026-12-23T10:20:51+00:00"
     }
   },
   "recent_hooks": [
-    "Here's the thing.",
     "Here's a quick one.",
     "This is literally me.",
     "Gaming funny, coming right up.",
@@ -150,24 +153,25 @@
     "Come in, have a listen.",
     "This one's painfully real.",
     "We've all been there, right?",
-    "This is why I love games."
+    "This is why I love games.",
+    "Here's your joke for today."
   ],
   "recent_outros": [
-    "If you laughed, hit like and come back tomorrow for another one.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Go on, familiar? Tell me your version in the comments.",
     "Hit like if that's ever been you, and come back tomorrow.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
-    "Tell me your version in the comments, I'll read them."
+    "Tell me your version in the comments, I'll read them.",
+    "So, who else has done this? Tell me in the comments."
   ],
   "recent_adlibs": [
-    "Painfully real. That's just how it goes, every single time.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "You know what I mean. And they still say it's just a game.",
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
     "Well, that's just how it goes. Every single time, no exceptions.",
     "And it happens every single time. Absolute classic. Every single time.",
-    "And that's not even the worst part. But you already know how it ends."
+    "And that's not even the worst part. But you already know how it ends.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "Painfully real. That's just how it goes, every single time.",
+    "You know what I mean. And they still say it's just a game."
   ],
   "posts": [
     {
@@ -289,6 +293,14 @@
       "publish_at": "2026-12-23T14:00:00Z",
       "created_at": "2026-12-23T06:19:38+00:00",
       "duration": 53.13
+    },
+    {
+      "joke_id": "floor+lastgame+second+story",
+      "title": "Why does everyone look at the floor in shooters? 😅 #shorts",
+      "video_id": "Httd2Rk_gPs",
+      "publish_at": "2026-12-23T18:00:00Z",
+      "created_at": "2026-12-23T10:20:55+00:00",
+      "duration": 53.63
     }
   ],
   "stats": {
@@ -357,10 +369,10 @@
     }
   },
   "recent_transitions": [
-    "Alright, one more.",
-    "Here's one more.",
-    "And here's another one.",
     "Now, second story.",
-    "And another one."
+    "And another one.",
+    "And here's a familiar one.",
+    "Next up.",
+    "And here's another one."
   ]
 }
