@@ -45,16 +45,16 @@
       "last": "2026-12-23T13:36:46+00:00"
     },
     "stream": {
-      "count": 1,
-      "last": "2026-12-22T00:02:58+00:00"
+      "count": 2,
+      "last": "2026-12-23T17:18:35+00:00"
     },
     "rpg": {
       "count": 1,
       "last": "2026-12-22T00:02:58+00:00"
     },
     "team": {
-      "count": 1,
-      "last": "2026-12-22T06:20:26+00:00"
+      "count": 2,
+      "last": "2026-12-23T17:18:35+00:00"
     },
     "fivemin": {
       "count": 1,
@@ -73,16 +73,16 @@
       "last": "2026-12-22T10:21:05+00:00"
     },
     "pingschool": {
-      "count": 1,
-      "last": "2026-12-22T10:21:05+00:00"
+      "count": 2,
+      "last": "2026-12-23T17:18:35+00:00"
     },
     "rule": {
       "count": 1,
       "last": "2026-12-22T10:21:05+00:00"
     },
     "bot": {
-      "count": 1,
-      "last": "2026-12-22T10:21:05+00:00"
+      "count": 2,
+      "last": "2026-12-23T17:18:35+00:00"
     },
     "puzzle": {
       "count": 1,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "This is literally me.",
     "Gaming funny, coming right up.",
     "Go on, admit it.",
     "Come in, have a listen.",
@@ -154,24 +153,25 @@
     "We've all been there, right?",
     "This is why I love games.",
     "Here's your joke for today.",
-    "Ah, the classics."
+    "Ah, the classics.",
+    "Let's do this quickly."
   ],
   "recent_outros": [
-    "Go on, familiar? Tell me your version in the comments.",
     "Hit like if that's ever been you, and come back tomorrow.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Tell me your version in the comments, I'll read them.",
     "So, who else has done this? Tell me in the comments.",
-    "That's how it is. Swing by again tomorrow, same time."
+    "That's how it is. Swing by again tomorrow, same time.",
+    "See you tomorrow, folks. Same place, same time."
   ],
   "recent_adlibs": [
-    "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "Painfully real. That's just how it goes, every single time.",
-    "You know what I mean. And they still say it's just a game.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
     "And it happens every single time. Absolute classic. Every single time.",
     "And that's not even the worst part. But you already know how it ends.",
-    "Nothing ever changes. And that's not even the worst part of it."
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "Sound familiar, right? Yeah, I thought so. We've all been there.",
+    "Painfully real. That's just how it goes, every single time.",
+    "Good luck playing after that. Funny and sad at the same time, honestly."
   ],
   "posts": [
     {
@@ -309,6 +309,14 @@
       "publish_at": "2026-12-24T06:00:00Z",
       "created_at": "2026-12-23T13:36:50+00:00",
       "duration": 58.37
+    },
+    {
+      "joke_id": "bot+pingschool+stream+team",
+      "title": "How to tell your teammate is a bot 🤖 #shorts",
+      "video_id": "l6-urjMI6HA",
+      "publish_at": "2026-12-24T10:00:00Z",
+      "created_at": "2026-12-23T17:18:40+00:00",
+      "duration": 56.3
     }
   ],
   "stats": {
@@ -377,10 +385,10 @@
     }
   },
   "recent_transitions": [
-    "Next up.",
-    "And here's another one.",
-    "Now about something else.",
     "Moving on.",
-    "Here's one more."
+    "Here's one more.",
+    "Next up.",
+    "And here's something else.",
+    "Now about something else."
   ]
 }
