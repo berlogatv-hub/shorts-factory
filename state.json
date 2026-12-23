@@ -123,10 +123,25 @@
     "noob": {
       "count": 1,
       "last": "2026-12-22T17:17:45+00:00"
+    },
+    "shelf": {
+      "count": 1,
+      "last": "2026-12-23T06:19:34+00:00"
+    },
+    "friend": {
+      "count": 1,
+      "last": "2026-12-23T06:19:34+00:00"
+    },
+    "mom": {
+      "count": 1,
+      "last": "2026-12-23T06:19:34+00:00"
+    },
+    "headset": {
+      "count": 1,
+      "last": "2026-12-23T06:19:34+00:00"
     }
   },
   "recent_hooks": [
-    "This is why I love games.",
     "Here's the thing.",
     "Here's a quick one.",
     "This is literally me.",
@@ -134,24 +149,25 @@
     "Go on, admit it.",
     "Come in, have a listen.",
     "This one's painfully real.",
-    "We've all been there, right?"
+    "We've all been there, right?",
+    "This is why I love games."
   ],
   "recent_outros": [
-    "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "If you laughed, hit like and come back tomorrow for another one.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Go on, familiar? Tell me your version in the comments.",
     "Hit like if that's ever been you, and come back tomorrow.",
-    "Like, subscribe, and I'll tell you the next one tomorrow."
+    "Like, subscribe, and I'll tell you the next one tomorrow.",
+    "Tell me your version in the comments, I'll read them."
   ],
   "recent_adlibs": [
-    "And that's not even the worst part. But you already know how it ends.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
     "Painfully real. That's just how it goes, every single time.",
     "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "You know what I mean. And they still say it's just a game."
+    "You know what I mean. And they still say it's just a game.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "And it happens every single time. Absolute classic. Every single time.",
+    "And that's not even the worst part. But you already know how it ends."
   ],
   "posts": [
     {
@@ -265,6 +281,14 @@
       "publish_at": "2026-12-23T10:00:00Z",
       "created_at": "2026-12-22T17:17:49+00:00",
       "duration": 61.77
+    },
+    {
+      "joke_id": "shelf+friend+mom+headset",
+      "title": "The 'later' shelf every gamer has 🎮 #shorts",
+      "video_id": "Luk9l2uWjYo",
+      "publish_at": "2026-12-23T14:00:00Z",
+      "created_at": "2026-12-23T06:19:38+00:00",
+      "duration": 53.13
     }
   ],
   "stats": {
@@ -333,10 +357,10 @@
     }
   },
   "recent_transitions": [
-    "And here's something else.",
-    "Now, second story.",
-    "Next up.",
     "Alright, one more.",
-    "Here's one more."
+    "Here's one more.",
+    "And here's another one.",
+    "Now, second story.",
+    "And another one."
   ]
 }
