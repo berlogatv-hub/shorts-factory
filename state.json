@@ -13,8 +13,8 @@
       "last": "2026-12-23T10:20:51+00:00"
     },
     "download": {
-      "count": 1,
-      "last": "2026-12-20T13:23:03+00:00"
+      "count": 2,
+      "last": "2026-12-23T13:36:46+00:00"
     },
     "save": {
       "count": 1,
@@ -33,16 +33,16 @@
       "last": "2026-12-21T13:38:26+00:00"
     },
     "rank": {
-      "count": 1,
-      "last": "2026-12-21T17:13:47+00:00"
+      "count": 2,
+      "last": "2026-12-23T13:36:46+00:00"
     },
     "balance": {
       "count": 1,
       "last": "2026-12-22T00:02:58+00:00"
     },
     "boss": {
-      "count": 1,
-      "last": "2026-12-22T00:02:58+00:00"
+      "count": 2,
+      "last": "2026-12-23T13:36:46+00:00"
     },
     "stream": {
       "count": 1,
@@ -61,8 +61,8 @@
       "last": "2026-12-22T06:20:26+00:00"
     },
     "music": {
-      "count": 1,
-      "last": "2026-12-22T06:20:26+00:00"
+      "count": 2,
+      "last": "2026-12-23T13:36:46+00:00"
     },
     "god": {
       "count": 1,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Here's a quick one.",
     "This is literally me.",
     "Gaming funny, coming right up.",
     "Go on, admit it.",
@@ -154,24 +153,25 @@
     "This one's painfully real.",
     "We've all been there, right?",
     "This is why I love games.",
-    "Here's your joke for today."
+    "Here's your joke for today.",
+    "Ah, the classics."
   ],
   "recent_outros": [
-    "Come back tomorrow — it gets even funnier, I promise.",
     "Go on, familiar? Tell me your version in the comments.",
     "Hit like if that's ever been you, and come back tomorrow.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Tell me your version in the comments, I'll read them.",
-    "So, who else has done this? Tell me in the comments."
+    "So, who else has done this? Tell me in the comments.",
+    "That's how it is. Swing by again tomorrow, same time."
   ],
   "recent_adlibs": [
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "And that's not even the worst part. But you already know how it ends.",
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
     "Absolute classic. Sound familiar, right? Yeah, thought so.",
     "Painfully real. That's just how it goes, every single time.",
-    "You know what I mean. And they still say it's just a game."
+    "You know what I mean. And they still say it's just a game.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "And it happens every single time. Absolute classic. Every single time.",
+    "And that's not even the worst part. But you already know how it ends.",
+    "Nothing ever changes. And that's not even the worst part of it."
   ],
   "posts": [
     {
@@ -301,6 +301,14 @@
       "publish_at": "2026-12-23T18:00:00Z",
       "created_at": "2026-12-23T10:20:55+00:00",
       "duration": 53.63
+    },
+    {
+      "joke_id": "download+music+boss+rank",
+      "title": "Downloaded the new one... and here we go 😭 #shorts",
+      "video_id": "raO3L8ZXv6Q",
+      "publish_at": "2026-12-24T06:00:00Z",
+      "created_at": "2026-12-23T13:36:50+00:00",
+      "duration": 58.37
     }
   ],
   "stats": {
@@ -369,10 +377,10 @@
     }
   },
   "recent_transitions": [
-    "Now, second story.",
-    "And another one.",
-    "And here's a familiar one.",
     "Next up.",
-    "And here's another one."
+    "And here's another one.",
+    "Now about something else.",
+    "Moving on.",
+    "Here's one more."
   ]
 }
