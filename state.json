@@ -17,16 +17,16 @@
       "last": "2026-12-23T13:36:46+00:00"
     },
     "save": {
-      "count": 1,
-      "last": "2026-12-20T17:26:04+00:00"
+      "count": 2,
+      "last": "2026-12-24T06:21:20+00:00"
     },
     "loading": {
       "count": 1,
       "last": "2026-12-21T06:28:29+00:00"
     },
     "tutorial": {
-      "count": 1,
-      "last": "2026-12-21T10:25:56+00:00"
+      "count": 2,
+      "last": "2026-12-24T06:21:20+00:00"
     },
     "inventory": {
       "count": 1,
@@ -57,16 +57,16 @@
       "last": "2026-12-23T17:18:35+00:00"
     },
     "fivemin": {
-      "count": 1,
-      "last": "2026-12-22T06:20:26+00:00"
+      "count": 2,
+      "last": "2026-12-24T06:21:20+00:00"
     },
     "music": {
       "count": 2,
       "last": "2026-12-23T13:36:46+00:00"
     },
     "god": {
-      "count": 1,
-      "last": "2026-12-22T06:20:26+00:00"
+      "count": 2,
+      "last": "2026-12-24T06:21:20+00:00"
     },
     "chat": {
       "count": 1,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Gaming funny, coming right up.",
     "Go on, admit it.",
     "Come in, have a listen.",
     "This one's painfully real.",
@@ -154,24 +153,25 @@
     "This is why I love games.",
     "Here's your joke for today.",
     "Ah, the classics.",
-    "Let's do this quickly."
+    "Let's do this quickly.",
+    "Here's the thing."
   ],
   "recent_outros": [
-    "Hit like if that's ever been you, and come back tomorrow.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Tell me your version in the comments, I'll read them.",
     "So, who else has done this? Tell me in the comments.",
     "That's how it is. Swing by again tomorrow, same time.",
-    "See you tomorrow, folks. Same place, same time."
+    "See you tomorrow, folks. Same place, same time.",
+    "Hit like if that's ever been you, and come back tomorrow."
   ],
   "recent_adlibs": [
-    "And it happens every single time. Absolute classic. Every single time.",
-    "And that's not even the worst part. But you already know how it ends.",
-    "Nothing ever changes. And that's not even the worst part of it.",
-    "Well, that's just how it goes. Every single time, no exceptions.",
     "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "Painfully real. That's just how it goes, every single time.",
-    "Good luck playing after that. Funny and sad at the same time, honestly."
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "Funny and sad at the same time. You know exactly what I mean.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "You know what I mean. And they still say it's just a game.",
+    "And it happens every single time. Absolute classic. Every single time."
   ],
   "posts": [
     {
@@ -317,6 +317,14 @@
       "publish_at": "2026-12-24T10:00:00Z",
       "created_at": "2026-12-23T17:18:40+00:00",
       "duration": 56.3
+    },
+    {
+      "joke_id": "save+god+fivemin+tutorial",
+      "title": "Why isn't there a save button in real life? 😅 #shorts",
+      "video_id": "vKrlZvagTzM",
+      "publish_at": "2026-12-24T14:00:00Z",
+      "created_at": "2026-12-24T06:21:27+00:00",
+      "duration": 52.1
     }
   ],
   "stats": {
@@ -385,10 +393,10 @@
     }
   },
   "recent_transitions": [
-    "Moving on.",
-    "Here's one more.",
-    "Next up.",
     "And here's something else.",
-    "Now about something else."
+    "Now about something else.",
+    "Moving on.",
+    "Okay, next one.",
+    "Here's one more."
   ]
 }
