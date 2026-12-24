@@ -69,8 +69,8 @@
       "last": "2026-12-24T06:21:20+00:00"
     },
     "chat": {
-      "count": 1,
-      "last": "2026-12-22T10:21:05+00:00"
+      "count": 2,
+      "last": "2026-12-24T13:34:51+00:00"
     },
     "pingschool": {
       "count": 2,
@@ -85,12 +85,12 @@
       "last": "2026-12-23T17:18:35+00:00"
     },
     "puzzle": {
-      "count": 1,
-      "last": "2026-12-22T10:21:05+00:00"
+      "count": 2,
+      "last": "2026-12-24T13:34:51+00:00"
     },
     "ammo": {
-      "count": 1,
-      "last": "2026-12-22T13:36:39+00:00"
+      "count": 2,
+      "last": "2026-12-24T13:34:51+00:00"
     },
     "skins": {
       "count": 2,
@@ -121,8 +121,8 @@
       "last": "2026-12-22T17:17:45+00:00"
     },
     "noob": {
-      "count": 1,
-      "last": "2026-12-22T17:17:45+00:00"
+      "count": 2,
+      "last": "2026-12-24T13:34:51+00:00"
     },
     "shelf": {
       "count": 1,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Come in, have a listen.",
     "This one's painfully real.",
     "We've all been there, right?",
     "This is why I love games.",
@@ -154,24 +153,25 @@
     "Ah, the classics.",
     "Let's do this quickly.",
     "Here's the thing.",
-    "Go on, admit it."
+    "Go on, admit it.",
+    "You know what annoys me most in games?"
   ],
   "recent_outros": [
-    "Tell me your version in the comments, I'll read them.",
     "So, who else has done this? Tell me in the comments.",
     "That's how it is. Swing by again tomorrow, same time.",
     "See you tomorrow, folks. Same place, same time.",
     "Hit like if that's ever been you, and come back tomorrow.",
-    "Come back tomorrow — it gets even funnier, I promise."
+    "Come back tomorrow — it gets even funnier, I promise.",
+    "Like, subscribe, and I'll tell you the next one tomorrow."
   ],
   "recent_adlibs": [
-    "You know what I mean. And they still say it's just a game.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "And that's not even the worst part. But you already know how it ends.",
-    "Painfully real. That's just how it goes, every single time.",
     "Absolute classic. Sound familiar, right? Yeah, thought so.",
     "Funny and sad at the same time. You know exactly what I mean.",
-    "Well, that's just how it goes. Every single time, no exceptions."
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "You know what I mean. And they still say it's just a game.",
+    "And it happens every single time. Absolute classic. Every single time."
   ],
   "posts": [
     {
@@ -333,6 +333,14 @@
       "publish_at": "2026-12-24T18:00:00Z",
       "created_at": "2026-12-24T10:20:09+00:00",
       "duration": 66.6
+    },
+    {
+      "joke_id": "puzzle+ammo+noob+chat",
+      "title": "The answer is always behind the door you already passed 🎮 #shorts",
+      "video_id": "j6xgbQ9uOWE",
+      "publish_at": "2026-12-25T06:00:00Z",
+      "created_at": "2026-12-24T13:34:54+00:00",
+      "duration": 57.07
     }
   ],
   "stats": {
@@ -401,10 +409,10 @@
     }
   },
   "recent_transitions": [
-    "Here's one more.",
-    "Now, second story.",
-    "Alright, one more.",
     "And here's another one.",
-    "Now about something else."
+    "Now about something else.",
+    "Here's one more.",
+    "And another one.",
+    "Now, second story."
   ]
 }
