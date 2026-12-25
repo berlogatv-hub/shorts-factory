@@ -41,8 +41,8 @@
       "last": "2026-12-25T06:22:38+00:00"
     },
     "boss": {
-      "count": 2,
-      "last": "2026-12-23T13:36:46+00:00"
+      "count": 3,
+      "last": "2026-12-25T10:18:05+00:00"
     },
     "stream": {
       "count": 2,
@@ -53,16 +53,16 @@
       "last": "2026-12-24T17:13:56+00:00"
     },
     "team": {
-      "count": 2,
-      "last": "2026-12-23T17:18:35+00:00"
+      "count": 3,
+      "last": "2026-12-25T10:18:05+00:00"
     },
     "fivemin": {
       "count": 2,
       "last": "2026-12-24T06:21:20+00:00"
     },
     "music": {
-      "count": 2,
-      "last": "2026-12-23T13:36:46+00:00"
+      "count": 3,
+      "last": "2026-12-25T10:18:05+00:00"
     },
     "god": {
       "count": 2,
@@ -105,8 +105,8 @@
       "last": "2026-12-24T10:20:04+00:00"
     },
     "advice": {
-      "count": 1,
-      "last": "2026-12-22T17:17:45+00:00"
+      "count": 2,
+      "last": "2026-12-25T10:18:05+00:00"
     },
     "luck": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "This is why I love games.",
     "Here's your joke for today.",
     "Ah, the classics.",
     "Let's do this quickly.",
@@ -154,24 +153,25 @@
     "Go on, admit it.",
     "You know what annoys me most in games?",
     "Got a thought about games.",
-    "Here's a quick one."
+    "Here's a quick one.",
+    "Come in, have a listen."
   ],
   "recent_outros": [
-    "See you tomorrow, folks. Same place, same time.",
     "Hit like if that's ever been you, and come back tomorrow.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Recognized yourself? Like. Didn't? Like anyway, it still counts.",
-    "Funny? Hit the heart. Not funny? Still come back tomorrow."
+    "Funny? Hit the heart. Not funny? Still come back tomorrow.",
+    "Subscribe — there's something new here every single day."
   ],
   "recent_adlibs": [
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "Funny and sad at the same time. You know exactly what I mean.",
-    "And that's not even the worst part. But you already know how it ends.",
     "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
     "Nothing ever changes. And that's not even the worst part of it.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so."
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "Painfully real. That's just how it goes, every single time.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "And it happens every single time. Absolute classic. Every single time.",
+    "And that's not even the worst part. But you already know how it ends."
   ],
   "posts": [
     {
@@ -357,6 +357,14 @@
       "publish_at": "2026-12-25T14:00:00Z",
       "created_at": "2026-12-25T06:22:42+00:00",
       "duration": 54.97
+    },
+    {
+      "joke_id": "team+music+boss+advice",
+      "title": "There's always a god on your team... just not on yours 🎮 #shorts",
+      "video_id": "Pjl0Xnbs9Cs",
+      "publish_at": "2026-12-25T18:00:00Z",
+      "created_at": "2026-12-25T10:18:08+00:00",
+      "duration": 57.3
     }
   ],
   "stats": {
@@ -425,10 +433,10 @@
     }
   },
   "recent_transitions": [
-    "And here's another one.",
-    "Now about something else.",
-    "One more.",
     "Now, second story.",
-    "Here's one more."
+    "Here's one more.",
+    "Moving on.",
+    "And here's another one.",
+    "And another one."
   ]
 }
