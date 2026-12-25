@@ -9,16 +9,16 @@
       "last": "2026-12-25T06:22:38+00:00"
     },
     "lastgame": {
-      "count": 2,
-      "last": "2026-12-23T10:20:51+00:00"
+      "count": 3,
+      "last": "2026-12-25T13:28:49+00:00"
     },
     "download": {
       "count": 2,
       "last": "2026-12-23T13:36:46+00:00"
     },
     "save": {
-      "count": 2,
-      "last": "2026-12-24T06:21:20+00:00"
+      "count": 3,
+      "last": "2026-12-25T13:28:49+00:00"
     },
     "loading": {
       "count": 2,
@@ -45,8 +45,8 @@
       "last": "2026-12-25T10:18:05+00:00"
     },
     "stream": {
-      "count": 2,
-      "last": "2026-12-23T17:18:35+00:00"
+      "count": 3,
+      "last": "2026-12-25T13:28:49+00:00"
     },
     "rpg": {
       "count": 2,
@@ -97,8 +97,8 @@
       "last": "2026-12-24T10:20:04+00:00"
     },
     "ping": {
-      "count": 1,
-      "last": "2026-12-22T13:36:39+00:00"
+      "count": 2,
+      "last": "2026-12-25T13:28:49+00:00"
     },
     "sleep": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Here's your joke for today.",
     "Ah, the classics.",
     "Let's do this quickly.",
     "Here's the thing.",
@@ -154,24 +153,25 @@
     "You know what annoys me most in games?",
     "Got a thought about games.",
     "Here's a quick one.",
-    "Come in, have a listen."
+    "Come in, have a listen.",
+    "Gaming funny, coming right up."
   ],
   "recent_outros": [
-    "Hit like if that's ever been you, and come back tomorrow.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Recognized yourself? Like. Didn't? Like anyway, it still counts.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
-    "Subscribe — there's something new here every single day."
+    "Subscribe — there's something new here every single day.",
+    "Go on, familiar? Tell me your version in the comments."
   ],
   "recent_adlibs": [
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Nothing ever changes. And that's not even the worst part of it.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "Painfully real. That's just how it goes, every single time.",
     "Well, that's just how it goes. Every single time, no exceptions.",
     "And it happens every single time. Absolute classic. Every single time.",
-    "And that's not even the worst part. But you already know how it ends."
+    "And that's not even the worst part. But you already know how it ends.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "Sound familiar, right? Yeah, I thought so. We've all been there.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "Funny and sad at the same time. You know exactly what I mean."
   ],
   "posts": [
     {
@@ -365,6 +365,14 @@
       "publish_at": "2026-12-25T18:00:00Z",
       "created_at": "2026-12-25T10:18:08+00:00",
       "duration": 57.3
+    },
+    {
+      "joke_id": "ping+stream+save+lastgame",
+      "title": "When your ping hits 900 but you still believe in victory 🎮 #shorts",
+      "video_id": "aC88SNd2mio",
+      "publish_at": "2026-12-26T06:00:00Z",
+      "created_at": "2026-12-25T13:28:53+00:00",
+      "duration": 63.13
     }
   ],
   "stats": {
@@ -433,10 +441,10 @@
     }
   },
   "recent_transitions": [
-    "Now, second story.",
-    "Here's one more.",
-    "Moving on.",
     "And here's another one.",
-    "And another one."
+    "And another one.",
+    "One more.",
+    "Okay, next one.",
+    "And here's a familiar one."
   ]
 }
