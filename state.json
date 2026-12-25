@@ -5,8 +5,8 @@
       "last": "2026-12-23T10:20:51+00:00"
     },
     "floor": {
-      "count": 2,
-      "last": "2026-12-23T10:20:51+00:00"
+      "count": 3,
+      "last": "2026-12-25T06:22:38+00:00"
     },
     "lastgame": {
       "count": 2,
@@ -37,8 +37,8 @@
       "last": "2026-12-23T13:36:46+00:00"
     },
     "balance": {
-      "count": 1,
-      "last": "2026-12-22T00:02:58+00:00"
+      "count": 2,
+      "last": "2026-12-25T06:22:38+00:00"
     },
     "boss": {
       "count": 2,
@@ -133,20 +133,19 @@
       "last": "2026-12-24T17:13:56+00:00"
     },
     "mom": {
-      "count": 1,
-      "last": "2026-12-23T06:19:34+00:00"
+      "count": 2,
+      "last": "2026-12-25T06:22:38+00:00"
     },
     "headset": {
       "count": 1,
       "last": "2026-12-23T06:19:34+00:00"
     },
     "story": {
-      "count": 1,
-      "last": "2026-12-23T10:20:51+00:00"
+      "count": 2,
+      "last": "2026-12-25T06:22:38+00:00"
     }
   },
   "recent_hooks": [
-    "We've all been there, right?",
     "This is why I love games.",
     "Here's your joke for today.",
     "Ah, the classics.",
@@ -154,24 +153,25 @@
     "Here's the thing.",
     "Go on, admit it.",
     "You know what annoys me most in games?",
-    "Got a thought about games."
+    "Got a thought about games.",
+    "Here's a quick one."
   ],
   "recent_outros": [
-    "That's how it is. Swing by again tomorrow, same time.",
     "See you tomorrow, folks. Same place, same time.",
     "Hit like if that's ever been you, and come back tomorrow.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
-    "Recognized yourself? Like. Didn't? Like anyway, it still counts."
+    "Recognized yourself? Like. Didn't? Like anyway, it still counts.",
+    "Funny? Hit the heart. Not funny? Still come back tomorrow."
   ],
   "recent_adlibs": [
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "You know what I mean. And they still say it's just a game.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "Painfully real. That's just how it goes, every single time.",
     "Good luck playing after that. Funny and sad at the same time, honestly.",
     "Well, that's just how it goes. Every single time, no exceptions.",
-    "Funny and sad at the same time. You know exactly what I mean."
+    "Funny and sad at the same time. You know exactly what I mean.",
+    "And that's not even the worst part. But you already know how it ends.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so."
   ],
   "posts": [
     {
@@ -349,6 +349,14 @@
       "publish_at": "2026-12-25T10:00:00Z",
       "created_at": "2026-12-24T17:14:03+00:00",
       "duration": 56.23
+    },
+    {
+      "joke_id": "balance+floor+story+mom",
+      "title": "'We made a small balance adjustment' 😭 #shorts",
+      "video_id": "qo9DOD3uiZo",
+      "publish_at": "2026-12-25T14:00:00Z",
+      "created_at": "2026-12-25T06:22:42+00:00",
+      "duration": 54.97
     }
   ],
   "stats": {
@@ -417,10 +425,10 @@
     }
   },
   "recent_transitions": [
-    "And another one.",
-    "Now, second story.",
-    "Moving on.",
     "And here's another one.",
-    "Now about something else."
+    "Now about something else.",
+    "One more.",
+    "Now, second story.",
+    "Here's one more."
   ]
 }
