@@ -25,8 +25,8 @@
       "last": "2026-12-24T10:20:04+00:00"
     },
     "tutorial": {
-      "count": 2,
-      "last": "2026-12-24T06:21:20+00:00"
+      "count": 3,
+      "last": "2026-12-25T17:09:38+00:00"
     },
     "inventory": {
       "count": 2,
@@ -57,24 +57,24 @@
       "last": "2026-12-25T10:18:05+00:00"
     },
     "fivemin": {
-      "count": 2,
-      "last": "2026-12-24T06:21:20+00:00"
+      "count": 3,
+      "last": "2026-12-25T17:09:38+00:00"
     },
     "music": {
       "count": 3,
       "last": "2026-12-25T10:18:05+00:00"
     },
     "god": {
-      "count": 2,
-      "last": "2026-12-24T06:21:20+00:00"
+      "count": 3,
+      "last": "2026-12-25T17:09:38+00:00"
     },
     "chat": {
       "count": 2,
       "last": "2026-12-24T13:34:51+00:00"
     },
     "pingschool": {
-      "count": 2,
-      "last": "2026-12-23T17:18:35+00:00"
+      "count": 3,
+      "last": "2026-12-25T17:09:38+00:00"
     },
     "rule": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Ah, the classics.",
     "Let's do this quickly.",
     "Here's the thing.",
     "Go on, admit it.",
@@ -154,24 +153,25 @@
     "Got a thought about games.",
     "Here's a quick one.",
     "Come in, have a listen.",
-    "Gaming funny, coming right up."
+    "Gaming funny, coming right up.",
+    "Familiar story?"
   ],
   "recent_outros": [
-    "Come back tomorrow — it gets even funnier, I promise.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Recognized yourself? Like. Didn't? Like anyway, it still counts.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Subscribe — there's something new here every single day.",
-    "Go on, familiar? Tell me your version in the comments."
+    "Go on, familiar? Tell me your version in the comments.",
+    "Come back tomorrow — it gets even funnier, I promise."
   ],
   "recent_adlibs": [
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "And that's not even the worst part. But you already know how it ends.",
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
     "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Funny and sad at the same time. You know exactly what I mean."
+    "Funny and sad at the same time. You know exactly what I mean.",
+    "You know what I mean. And they still say it's just a game.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "And that's not even the worst part. But you already know how it ends.",
+    "Nothing ever changes. And that's not even the worst part of it."
   ],
   "posts": [
     {
@@ -373,6 +373,14 @@
       "publish_at": "2026-12-26T06:00:00Z",
       "created_at": "2026-12-25T13:28:53+00:00",
       "duration": 63.13
+    },
+    {
+      "joke_id": "pingschool+fivemin+tutorial+god",
+      "title": "They taught you ping in school, and it's still 900 🎮 #shorts",
+      "video_id": "11eCQ1hWFgM",
+      "publish_at": "2026-12-26T10:00:00Z",
+      "created_at": "2026-12-25T17:09:44+00:00",
+      "duration": 52.47
     }
   ],
   "stats": {
@@ -441,10 +449,10 @@
     }
   },
   "recent_transitions": [
-    "And here's another one.",
-    "And another one.",
-    "One more.",
     "Okay, next one.",
-    "And here's a familiar one."
+    "And here's a familiar one.",
+    "And here's something else.",
+    "Here's one more.",
+    "Alright, one more."
   ]
 }
