@@ -33,8 +33,8 @@
       "last": "2026-12-24T10:20:04+00:00"
     },
     "rank": {
-      "count": 2,
-      "last": "2026-12-23T13:36:46+00:00"
+      "count": 3,
+      "last": "2026-12-26T06:11:22+00:00"
     },
     "balance": {
       "count": 2,
@@ -69,8 +69,8 @@
       "last": "2026-12-25T17:09:38+00:00"
     },
     "chat": {
-      "count": 2,
-      "last": "2026-12-24T13:34:51+00:00"
+      "count": 3,
+      "last": "2026-12-26T06:11:22+00:00"
     },
     "pingschool": {
       "count": 3,
@@ -113,12 +113,12 @@
       "last": "2026-12-24T17:13:56+00:00"
     },
     "fear": {
-      "count": 1,
-      "last": "2026-12-22T17:17:45+00:00"
+      "count": 2,
+      "last": "2026-12-26T06:11:22+00:00"
     },
     "childhood": {
-      "count": 1,
-      "last": "2026-12-22T17:17:45+00:00"
+      "count": 2,
+      "last": "2026-12-26T06:11:22+00:00"
     },
     "noob": {
       "count": 2,
@@ -137,8 +137,8 @@
       "last": "2026-12-25T06:22:38+00:00"
     },
     "headset": {
-      "count": 1,
-      "last": "2026-12-23T06:19:34+00:00"
+      "count": 2,
+      "last": "2026-12-26T06:11:22+00:00"
     },
     "story": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Let's do this quickly.",
     "Here's the thing.",
     "Go on, admit it.",
     "You know what annoys me most in games?",
@@ -154,24 +153,25 @@
     "Here's a quick one.",
     "Come in, have a listen.",
     "Gaming funny, coming right up.",
-    "Familiar story?"
+    "Familiar story?",
+    "Listen, funny story."
   ],
   "recent_outros": [
-    "Like, subscribe, and I'll tell you the next one tomorrow.",
     "Recognized yourself? Like. Didn't? Like anyway, it still counts.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Subscribe — there's something new here every single day.",
     "Go on, familiar? Tell me your version in the comments.",
-    "Come back tomorrow — it gets even funnier, I promise."
+    "Come back tomorrow — it gets even funnier, I promise.",
+    "Hit like if that's ever been you, and come back tomorrow."
   ],
   "recent_adlibs": [
-    "Sound familiar, right? Yeah, I thought so. We've all been there.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Funny and sad at the same time. You know exactly what I mean.",
-    "You know what I mean. And they still say it's just a game.",
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
     "And that's not even the worst part. But you already know how it ends.",
-    "Nothing ever changes. And that's not even the worst part of it."
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "Painfully real. That's just how it goes, every single time."
   ],
   "posts": [
     {
@@ -381,6 +381,14 @@
       "publish_at": "2026-12-26T10:00:00Z",
       "created_at": "2026-12-25T17:09:44+00:00",
       "duration": 52.47
+    },
+    {
+      "joke_id": "fear+childhood+headset+rank+chat",
+      "title": "The scariest monster in an online game is your teammate 😂 #shorts",
+      "video_id": "sxeVs9LEdEA",
+      "publish_at": "2026-12-26T14:00:00Z",
+      "created_at": "2026-12-26T06:11:28+00:00",
+      "duration": 61.87
     }
   ],
   "stats": {
@@ -449,10 +457,10 @@
     }
   },
   "recent_transitions": [
-    "Okay, next one.",
-    "And here's a familiar one.",
-    "And here's something else.",
-    "Here's one more.",
-    "Alright, one more."
+    "Alright, one more.",
+    "Moving on.",
+    "Now, second story.",
+    "One more.",
+    "Here's one more."
   ]
 }
