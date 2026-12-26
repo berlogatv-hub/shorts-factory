@@ -77,16 +77,16 @@
       "last": "2026-12-25T17:09:38+00:00"
     },
     "rule": {
-      "count": 2,
-      "last": "2026-12-24T10:20:04+00:00"
+      "count": 3,
+      "last": "2026-12-26T10:07:00+00:00"
     },
     "bot": {
       "count": 2,
       "last": "2026-12-23T17:18:35+00:00"
     },
     "puzzle": {
-      "count": 2,
-      "last": "2026-12-24T13:34:51+00:00"
+      "count": 3,
+      "last": "2026-12-26T10:07:00+00:00"
     },
     "ammo": {
       "count": 2,
@@ -121,12 +121,12 @@
       "last": "2026-12-26T06:11:22+00:00"
     },
     "noob": {
-      "count": 2,
-      "last": "2026-12-24T13:34:51+00:00"
+      "count": 3,
+      "last": "2026-12-26T10:07:00+00:00"
     },
     "shelf": {
-      "count": 2,
-      "last": "2026-12-24T17:13:56+00:00"
+      "count": 3,
+      "last": "2026-12-26T10:07:00+00:00"
     },
     "friend": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Here's the thing.",
     "Go on, admit it.",
     "You know what annoys me most in games?",
     "Got a thought about games.",
@@ -154,24 +153,25 @@
     "Come in, have a listen.",
     "Gaming funny, coming right up.",
     "Familiar story?",
-    "Listen, funny story."
+    "Listen, funny story.",
+    "This is why I love games."
   ],
   "recent_outros": [
-    "Recognized yourself? Like. Didn't? Like anyway, it still counts.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Subscribe — there's something new here every single day.",
     "Go on, familiar? Tell me your version in the comments.",
     "Come back tomorrow — it gets even funnier, I promise.",
-    "Hit like if that's ever been you, and come back tomorrow."
+    "Hit like if that's ever been you, and come back tomorrow.",
+    "If you laughed, hit like and come back tomorrow for another one."
   ],
   "recent_adlibs": [
-    "And that's not even the worst part. But you already know how it ends.",
-    "Nothing ever changes. And that's not even the worst part of it.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
     "That's how it goes. Funny, isn't it? And yet we keep playing.",
     "Well, that's just how it goes. Every single time, no exceptions.",
-    "Painfully real. That's just how it goes, every single time."
+    "Painfully real. That's just how it goes, every single time.",
+    "Funny and sad at the same time. You know exactly what I mean.",
+    "You know what I mean. And they still say it's just a game.",
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised."
   ],
   "posts": [
     {
@@ -389,6 +389,14 @@
       "publish_at": "2026-12-26T14:00:00Z",
       "created_at": "2026-12-26T06:11:28+00:00",
       "duration": 61.87
+    },
+    {
+      "joke_id": "shelf+noob+rule+puzzle",
+      "title": "The 'later' shelf every gamer has 🎮 #shorts",
+      "video_id": "QJIh8EW2LN0",
+      "publish_at": "2026-12-26T18:00:00Z",
+      "created_at": "2026-12-26T10:07:04+00:00",
+      "duration": 52.47
     }
   ],
   "stats": {
@@ -457,10 +465,10 @@
     }
   },
   "recent_transitions": [
-    "Alright, one more.",
-    "Moving on.",
-    "Now, second story.",
     "One more.",
-    "Here's one more."
+    "Here's one more.",
+    "And another one.",
+    "Moving on.",
+    "Next up."
   ]
 }
