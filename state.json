@@ -1,8 +1,8 @@
 {
   "jokes": {
     "second": {
-      "count": 2,
-      "last": "2026-12-23T10:20:51+00:00"
+      "count": 3,
+      "last": "2026-12-26T13:24:24+00:00"
     },
     "floor": {
       "count": 3,
@@ -13,8 +13,8 @@
       "last": "2026-12-25T13:28:49+00:00"
     },
     "download": {
-      "count": 2,
-      "last": "2026-12-23T13:36:46+00:00"
+      "count": 3,
+      "last": "2026-12-26T13:24:24+00:00"
     },
     "save": {
       "count": 3,
@@ -29,8 +29,8 @@
       "last": "2026-12-25T17:09:38+00:00"
     },
     "inventory": {
-      "count": 2,
-      "last": "2026-12-24T10:20:04+00:00"
+      "count": 3,
+      "last": "2026-12-26T13:24:24+00:00"
     },
     "rank": {
       "count": 3,
@@ -101,16 +101,16 @@
       "last": "2026-12-25T13:28:49+00:00"
     },
     "sleep": {
-      "count": 2,
-      "last": "2026-12-24T10:20:04+00:00"
+      "count": 3,
+      "last": "2026-12-26T13:24:24+00:00"
     },
     "advice": {
       "count": 2,
       "last": "2026-12-25T10:18:05+00:00"
     },
     "luck": {
-      "count": 2,
-      "last": "2026-12-24T17:13:56+00:00"
+      "count": 3,
+      "last": "2026-12-26T13:24:24+00:00"
     },
     "fear": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Go on, admit it.",
     "You know what annoys me most in games?",
     "Got a thought about games.",
     "Here's a quick one.",
@@ -154,24 +153,25 @@
     "Gaming funny, coming right up.",
     "Familiar story?",
     "Listen, funny story.",
-    "This is why I love games."
+    "This is why I love games.",
+    "Go on, admit it."
   ],
   "recent_outros": [
-    "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Subscribe — there's something new here every single day.",
     "Go on, familiar? Tell me your version in the comments.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Hit like if that's ever been you, and come back tomorrow.",
-    "If you laughed, hit like and come back tomorrow for another one."
+    "If you laughed, hit like and come back tomorrow for another one.",
+    "So, who else has done this? Tell me in the comments."
   ],
   "recent_adlibs": [
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "Painfully real. That's just how it goes, every single time.",
-    "Funny and sad at the same time. You know exactly what I mean.",
-    "You know what I mean. And they still say it's just a game.",
     "Nothing ever changes. And that's not even the worst part of it.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised."
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "And that's not even the worst part. But you already know how it ends.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "You know what I mean. And they still say it's just a game."
   ],
   "posts": [
     {
@@ -397,6 +397,14 @@
       "publish_at": "2026-12-26T18:00:00Z",
       "created_at": "2026-12-26T10:07:04+00:00",
       "duration": 52.47
+    },
+    {
+      "joke_id": "second+inventory+sleep+download+luck",
+      "title": "Second playthrough, same choices 😅 #shorts",
+      "video_id": "B67YR32J7PI",
+      "publish_at": "2026-12-27T06:00:00Z",
+      "created_at": "2026-12-26T13:24:30+00:00",
+      "duration": 66.3
     }
   ],
   "stats": {
@@ -465,10 +473,10 @@
     }
   },
   "recent_transitions": [
+    "Next up.",
+    "And here's something else.",
     "One more.",
-    "Here's one more.",
-    "And another one.",
-    "Moving on.",
-    "Next up."
+    "Alright, one more.",
+    "Now about something else."
   ]
 }
