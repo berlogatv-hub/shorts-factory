@@ -29,20 +29,20 @@
       "last": "2026-12-31T06:23:18+00:00"
     },
     "inventory": {
-      "count": 3,
-      "last": "2026-12-26T13:24:24+00:00"
+      "count": 4,
+      "last": "2026-12-31T17:17:00+00:00"
     },
     "rank": {
       "count": 4,
       "last": "2026-12-31T10:19:58+00:00"
     },
     "balance": {
-      "count": 2,
-      "last": "2026-12-25T06:22:38+00:00"
+      "count": 3,
+      "last": "2026-12-31T17:17:00+00:00"
     },
     "boss": {
-      "count": 3,
-      "last": "2026-12-25T10:18:05+00:00"
+      "count": 4,
+      "last": "2026-12-31T17:17:00+00:00"
     },
     "stream": {
       "count": 3,
@@ -57,8 +57,8 @@
       "last": "2026-12-31T13:33:32+00:00"
     },
     "fivemin": {
-      "count": 3,
-      "last": "2026-12-25T17:09:38+00:00"
+      "count": 4,
+      "last": "2026-12-31T17:17:00+00:00"
     },
     "music": {
       "count": 3,
@@ -121,8 +121,8 @@
       "last": "2026-12-26T06:11:22+00:00"
     },
     "noob": {
-      "count": 3,
-      "last": "2026-12-26T10:07:00+00:00"
+      "count": 4,
+      "last": "2026-12-31T17:17:00+00:00"
     },
     "shelf": {
       "count": 3,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Familiar story?",
     "Listen, funny story.",
     "This is why I love games.",
     "Go on, admit it.",
@@ -154,24 +153,25 @@
     "This one's painfully real.",
     "This is literally me.",
     "We've all been there, right?",
-    "Here's the thing."
+    "Here's the thing.",
+    "Familiar story?"
   ],
   "recent_outros": [
-    "So, who else has done this? Tell me in the comments.",
     "See you tomorrow, folks. Same place, same time.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Tell me your version in the comments, I'll read them.",
     "Go on, familiar? Tell me your version in the comments.",
-    "Come back tomorrow — it gets even funnier, I promise."
+    "Come back tomorrow — it gets even funnier, I promise.",
+    "Subscribe — there's something new here every single day."
   ],
   "recent_adlibs": [
-    "Nothing ever changes. And that's not even the worst part of it.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "You know what I mean. And they still say it's just a game.",
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
-    "Funny and sad at the same time. You know exactly what I mean.",
     "And that's not even the worst part. But you already know how it ends.",
-    "Sound familiar, right? Yeah, I thought so. We've all been there."
+    "Sound familiar, right? Yeah, I thought so. We've all been there.",
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "And it happens every single time. Absolute classic. Every single time.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing."
   ],
   "posts": [
     {
@@ -445,6 +445,14 @@
       "publish_at": "2026-12-31T18:00:00Z",
       "created_at": "2026-12-31T13:33:36+00:00",
       "duration": 57.97
+    },
+    {
+      "joke_id": "noob+fivemin+inventory+balance+boss",
+      "title": "Five years of experience vs a total newbie 🎮 #shorts",
+      "video_id": "ucRlp6-LLII",
+      "publish_at": "2027-01-01T06:00:00Z",
+      "created_at": "2026-12-31T17:17:05+00:00",
+      "duration": 69.2
     }
   ],
   "stats": {
@@ -513,10 +521,10 @@
     }
   },
   "recent_transitions": [
-    "Moving on.",
+    "And another one.",
+    "Here's one more.",
     "Next up.",
-    "And here's another one.",
-    "And here's a familiar one.",
-    "And another one."
+    "Now about something else.",
+    "Okay, next one."
   ]
 }
