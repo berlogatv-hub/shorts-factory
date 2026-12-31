@@ -41,7 +41,14 @@ def build_description(script: dict) -> str:
 
 
 def build_tags(script: dict) -> list[str]:
-    tags = ["gaming", "funny", "gaming funnies", "gaming humor", "gamer", "funny shorts", "shorts", "relatable gaming", "gta6", "gta 6"]
+    tags = [
+        "gaming", "funny", "gaming funnies", "gaming humor", "gamer", "funny shorts", "shorts",
+        "relatable gaming", "gta6", "gta 6", "viral shorts", "best shorts", "daily shorts",
+        "funny clips", "trending shorts", "random videos", "30 second videos", "entertainment shorts",
+        "wow clips", "satisfying clips", "cool videos", "gaming shorts", "gta 6 clips", "cars",
+        "supercars", "dreamcar", "luxury cars", "car edits", "hypercars", "jdm", "carspotting",
+        "shorts feed", "shorts channel", "best of internet", "grand theft auto 6",
+    ]
     if script.get("tag"):
         tags.append(script["tag"].lower())
     return tags
