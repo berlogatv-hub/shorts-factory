@@ -17,12 +17,12 @@
       "last": "2026-12-26T13:24:24+00:00"
     },
     "save": {
-      "count": 3,
-      "last": "2026-12-25T13:28:49+00:00"
+      "count": 4,
+      "last": "2026-12-31T00:33:17+00:00"
     },
     "loading": {
-      "count": 2,
-      "last": "2026-12-24T10:20:04+00:00"
+      "count": 3,
+      "last": "2026-12-31T00:33:17+00:00"
     },
     "tutorial": {
       "count": 3,
@@ -85,8 +85,8 @@
       "last": "2026-12-23T17:18:35+00:00"
     },
     "puzzle": {
-      "count": 3,
-      "last": "2026-12-26T10:07:00+00:00"
+      "count": 4,
+      "last": "2026-12-31T00:33:17+00:00"
     },
     "ammo": {
       "count": 3,
@@ -105,8 +105,8 @@
       "last": "2026-12-26T13:24:24+00:00"
     },
     "advice": {
-      "count": 3,
-      "last": "2026-12-26T17:02:19+00:00"
+      "count": 4,
+      "last": "2026-12-31T00:33:17+00:00"
     },
     "luck": {
       "count": 3,
@@ -137,8 +137,8 @@
       "last": "2026-12-26T17:02:19+00:00"
     },
     "headset": {
-      "count": 2,
-      "last": "2026-12-26T06:11:22+00:00"
+      "count": 3,
+      "last": "2026-12-31T00:33:17+00:00"
     },
     "story": {
       "count": 2,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Got a thought about games.",
     "Here's a quick one.",
     "Come in, have a listen.",
     "Gaming funny, coming right up.",
@@ -154,24 +153,25 @@
     "Listen, funny story.",
     "This is why I love games.",
     "Go on, admit it.",
-    "Bet you've done this too."
+    "Bet you've done this too.",
+    "This one's painfully real."
   ],
   "recent_outros": [
-    "Go on, familiar? Tell me your version in the comments.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Hit like if that's ever been you, and come back tomorrow.",
     "If you laughed, hit like and come back tomorrow for another one.",
     "So, who else has done this? Tell me in the comments.",
-    "See you tomorrow, folks. Same place, same time."
+    "See you tomorrow, folks. Same place, same time.",
+    "Funny? Hit the heart. Not funny? Still come back tomorrow."
   ],
   "recent_adlibs": [
-    "Well, that's just how it goes. Every single time, no exceptions.",
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
-    "You know what I mean. And they still say it's just a game.",
-    "Funny and sad at the same time. You know exactly what I mean.",
-    "Painfully real. That's just how it goes, every single time.",
     "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "And that's not even the worst part. But you already know how it ends."
+    "And that's not even the worst part. But you already know how it ends.",
+    "Sound familiar, right? Yeah, I thought so. We've all been there.",
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "Painfully real. That's just how it goes, every single time."
   ],
   "posts": [
     {
@@ -413,6 +413,14 @@
       "publish_at": "2026-12-27T10:00:00Z",
       "created_at": "2026-12-26T17:02:23+00:00",
       "duration": 57.73
+    },
+    {
+      "joke_id": "advice+save+headset+loading+puzzle",
+      "title": "'Just play for fun' — thanks, it left years ago 😅 #shorts",
+      "video_id": "LQ0di5JPJU0",
+      "publish_at": "2026-12-31T06:00:00Z",
+      "created_at": "2026-12-31T00:33:20+00:00",
+      "duration": 65.57
     }
   ],
   "stats": {
@@ -481,10 +489,10 @@
     }
   },
   "recent_transitions": [
-    "Alright, one more.",
-    "Now about something else.",
+    "Next up.",
+    "Moving on.",
+    "One more.",
     "And another one.",
-    "And here's a familiar one.",
-    "Next up."
+    "Here's one more."
   ]
 }
