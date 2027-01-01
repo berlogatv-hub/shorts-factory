@@ -5,8 +5,8 @@
       "last": "2027-01-01T06:24:35+00:00"
     },
     "floor": {
-      "count": 3,
-      "last": "2026-12-25T06:22:38+00:00"
+      "count": 4,
+      "last": "2027-01-01T14:49:01+00:00"
     },
     "lastgame": {
       "count": 4,
@@ -45,8 +45,8 @@
       "last": "2026-12-31T17:17:00+00:00"
     },
     "stream": {
-      "count": 3,
-      "last": "2026-12-25T13:28:49+00:00"
+      "count": 4,
+      "last": "2027-01-01T14:49:01+00:00"
     },
     "rpg": {
       "count": 3,
@@ -61,16 +61,16 @@
       "last": "2026-12-31T17:17:00+00:00"
     },
     "music": {
-      "count": 3,
-      "last": "2026-12-25T10:18:05+00:00"
+      "count": 4,
+      "last": "2027-01-01T14:49:01+00:00"
     },
     "god": {
       "count": 4,
       "last": "2026-12-31T13:33:32+00:00"
     },
     "chat": {
-      "count": 3,
-      "last": "2026-12-26T06:11:22+00:00"
+      "count": 4,
+      "last": "2027-01-01T14:49:01+00:00"
     },
     "pingschool": {
       "count": 4,
@@ -113,8 +113,8 @@
       "last": "2026-12-31T06:23:18+00:00"
     },
     "fear": {
-      "count": 2,
-      "last": "2026-12-26T06:11:22+00:00"
+      "count": 3,
+      "last": "2027-01-01T14:49:01+00:00"
     },
     "childhood": {
       "count": 3,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Go on, admit it.",
     "Bet you've done this too.",
     "This one's painfully real.",
     "This is literally me.",
@@ -154,24 +153,25 @@
     "Here's the thing.",
     "Familiar story?",
     "Guess what I just remembered.",
-    "See if you recognize yourself."
+    "See if you recognize yourself.",
+    "Joke of the day, listen up."
   ],
   "recent_outros": [
-    "Tell me your version in the comments, I'll read them.",
     "Go on, familiar? Tell me your version in the comments.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Subscribe — there's something new here every single day.",
     "That's how it is. Swing by again tomorrow, same time.",
-    "Like, subscribe, and I'll tell you the next one tomorrow."
+    "Like, subscribe, and I'll tell you the next one tomorrow.",
+    "See you tomorrow, folks. Same place, same time."
   ],
   "recent_adlibs": [
+    "And that's not even the worst part. But you already know how it ends.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
     "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "Nothing ever changes. And that's not even the worst part of it.",
-    "You know what I mean. And they still say it's just a game.",
-    "Funny and sad at the same time. You know exactly what I mean.",
-    "Good luck playing after that. Funny and sad at the same time, honestly.",
-    "And that's not even the worst part. But you already know how it ends.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so."
+    "Painfully real. That's just how it goes, every single time.",
+    "And it happens every single time. Absolute classic. Every single time.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised."
   ],
   "posts": [
     {
@@ -469,6 +469,14 @@
       "publish_at": "2027-01-01T14:00:00Z",
       "created_at": "2027-01-01T10:21:25+00:00",
       "duration": 52.6
+    },
+    {
+      "joke_id": "fear+floor+chat+stream+music",
+      "title": "The scariest monster in an online game is your teammate 😂 #shorts",
+      "video_id": "3HmNGK86sHE",
+      "publish_at": "2027-01-01T18:00:00Z",
+      "created_at": "2027-01-01T14:49:05+00:00",
+      "duration": 66.83
     }
   ],
   "stats": {
@@ -537,10 +545,10 @@
     }
   },
   "recent_transitions": [
-    "Here's one more.",
-    "One more.",
-    "And here's another one.",
-    "Now, second story.",
-    "And here's a familiar one."
+    "And here's a familiar one.",
+    "Okay, next one.",
+    "Now about something else.",
+    "And another one.",
+    "Alright, one more."
   ]
 }
