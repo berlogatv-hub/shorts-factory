@@ -21,8 +21,8 @@
       "last": "2026-12-31T00:33:17+00:00"
     },
     "loading": {
-      "count": 3,
-      "last": "2026-12-31T00:33:17+00:00"
+      "count": 4,
+      "last": "2027-01-01T17:11:42+00:00"
     },
     "tutorial": {
       "count": 4,
@@ -73,8 +73,8 @@
       "last": "2027-01-01T14:49:01+00:00"
     },
     "pingschool": {
-      "count": 4,
-      "last": "2026-12-31T06:23:18+00:00"
+      "count": 5,
+      "last": "2027-01-01T17:11:42+00:00"
     },
     "rule": {
       "count": 4,
@@ -133,12 +133,12 @@
       "last": "2027-01-01T10:21:20+00:00"
     },
     "mom": {
-      "count": 4,
-      "last": "2026-12-31T06:23:18+00:00"
+      "count": 5,
+      "last": "2027-01-01T17:11:42+00:00"
     },
     "headset": {
-      "count": 3,
-      "last": "2026-12-31T00:33:17+00:00"
+      "count": 4,
+      "last": "2027-01-01T17:11:42+00:00"
     },
     "story": {
       "count": 3,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "Bet you've done this too.",
     "This one's painfully real.",
     "This is literally me.",
     "We've all been there, right?",
@@ -154,24 +153,25 @@
     "Familiar story?",
     "Guess what I just remembered.",
     "See if you recognize yourself.",
-    "Joke of the day, listen up."
+    "Joke of the day, listen up.",
+    "Listen, funny story."
   ],
   "recent_outros": [
-    "Go on, familiar? Tell me your version in the comments.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Subscribe — there's something new here every single day.",
     "That's how it is. Swing by again tomorrow, same time.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
-    "See you tomorrow, folks. Same place, same time."
+    "See you tomorrow, folks. Same place, same time.",
+    "Funny? Hit the heart. Not funny? Still come back tomorrow."
   ],
   "recent_adlibs": [
-    "And that's not even the worst part. But you already know how it ends.",
-    "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "Sound familiar, right? Yeah, I thought so. We've all been there.",
-    "Nothing ever changes. And that's not even the worst part of it.",
     "Painfully real. That's just how it goes, every single time.",
     "And it happens every single time. Absolute classic. Every single time.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised."
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "That's how it goes. Funny, isn't it? And yet we keep playing.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so.",
+    "Well, that's just how it goes. Every single time, no exceptions."
   ],
   "posts": [
     {
@@ -477,6 +477,14 @@
       "publish_at": "2027-01-01T18:00:00Z",
       "created_at": "2027-01-01T14:49:05+00:00",
       "duration": 66.83
+    },
+    {
+      "joke_id": "mom+headset+pingschool+loading",
+      "title": "Mom walks in during the loudest cutscene 😅 #shorts",
+      "video_id": "zkQiTZ_C64k",
+      "publish_at": "2027-01-02T06:00:00Z",
+      "created_at": "2027-01-01T17:11:46+00:00",
+      "duration": 56.47
     }
   ],
   "stats": {
@@ -545,10 +553,10 @@
     }
   },
   "recent_transitions": [
-    "And here's a familiar one.",
-    "Okay, next one.",
-    "Now about something else.",
     "And another one.",
-    "Alright, one more."
+    "Alright, one more.",
+    "Next up.",
+    "Okay, next one.",
+    "And here's something else."
   ]
 }
