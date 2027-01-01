@@ -117,20 +117,20 @@
       "last": "2026-12-26T06:11:22+00:00"
     },
     "childhood": {
-      "count": 2,
-      "last": "2026-12-26T06:11:22+00:00"
+      "count": 3,
+      "last": "2027-01-01T10:21:20+00:00"
     },
     "noob": {
       "count": 4,
       "last": "2026-12-31T17:17:00+00:00"
     },
     "shelf": {
-      "count": 3,
-      "last": "2026-12-26T10:07:00+00:00"
+      "count": 4,
+      "last": "2027-01-01T10:21:20+00:00"
     },
     "friend": {
-      "count": 2,
-      "last": "2026-12-24T17:13:56+00:00"
+      "count": 3,
+      "last": "2027-01-01T10:21:20+00:00"
     },
     "mom": {
       "count": 4,
@@ -141,12 +141,11 @@
       "last": "2026-12-31T00:33:17+00:00"
     },
     "story": {
-      "count": 2,
-      "last": "2026-12-25T06:22:38+00:00"
+      "count": 3,
+      "last": "2027-01-01T10:21:20+00:00"
     }
   },
   "recent_hooks": [
-    "This is why I love games.",
     "Go on, admit it.",
     "Bet you've done this too.",
     "This one's painfully real.",
@@ -154,24 +153,25 @@
     "We've all been there, right?",
     "Here's the thing.",
     "Familiar story?",
-    "Guess what I just remembered."
+    "Guess what I just remembered.",
+    "See if you recognize yourself."
   ],
   "recent_outros": [
-    "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Tell me your version in the comments, I'll read them.",
     "Go on, familiar? Tell me your version in the comments.",
     "Come back tomorrow — it gets even funnier, I promise.",
     "Subscribe — there's something new here every single day.",
-    "That's how it is. Swing by again tomorrow, same time."
+    "That's how it is. Swing by again tomorrow, same time.",
+    "Like, subscribe, and I'll tell you the next one tomorrow."
   ],
   "recent_adlibs": [
-    "And it happens every single time. Absolute classic. Every single time.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
-    "Well, that's just how it goes. Every single time, no exceptions.",
     "Sound familiar, right? Yeah, I thought so. We've all been there.",
     "Nothing ever changes. And that's not even the worst part of it.",
-    "You know what I mean. And they still say it's just a game."
+    "You know what I mean. And they still say it's just a game.",
+    "Funny and sad at the same time. You know exactly what I mean.",
+    "Good luck playing after that. Funny and sad at the same time, honestly.",
+    "And that's not even the worst part. But you already know how it ends.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so."
   ],
   "posts": [
     {
@@ -461,6 +461,14 @@
       "publish_at": "2027-01-01T10:00:00Z",
       "created_at": "2027-01-01T06:24:38+00:00",
       "duration": 60.4
+    },
+    {
+      "joke_id": "friend+shelf+childhood+story",
+      "title": "The best gaming friend is the one who doesn't scream 🎧 #shorts",
+      "video_id": "TKU_-txv_6M",
+      "publish_at": "2027-01-01T14:00:00Z",
+      "created_at": "2027-01-01T10:21:25+00:00",
+      "duration": 52.6
     }
   ],
   "stats": {
@@ -529,10 +537,10 @@
     }
   },
   "recent_transitions": [
-    "Now about something else.",
-    "Okay, next one.",
-    "Moving on.",
     "Here's one more.",
-    "One more."
+    "One more.",
+    "And here's another one.",
+    "Now, second story.",
+    "And here's a familiar one."
   ]
 }
