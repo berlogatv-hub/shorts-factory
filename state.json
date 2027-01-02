@@ -53,8 +53,8 @@
       "last": "2026-12-31T10:19:58+00:00"
     },
     "team": {
-      "count": 5,
-      "last": "2026-12-31T13:33:32+00:00"
+      "count": 6,
+      "last": "2027-01-02T06:11:28+00:00"
     },
     "fivemin": {
       "count": 4,
@@ -77,8 +77,8 @@
       "last": "2027-01-01T17:11:42+00:00"
     },
     "rule": {
-      "count": 4,
-      "last": "2026-12-31T10:19:58+00:00"
+      "count": 5,
+      "last": "2027-01-02T06:11:28+00:00"
     },
     "bot": {
       "count": 3,
@@ -89,8 +89,8 @@
       "last": "2026-12-31T00:33:17+00:00"
     },
     "ammo": {
-      "count": 4,
-      "last": "2026-12-31T10:19:58+00:00"
+      "count": 5,
+      "last": "2027-01-02T06:11:28+00:00"
     },
     "skins": {
       "count": 3,
@@ -109,8 +109,8 @@
       "last": "2026-12-31T00:33:17+00:00"
     },
     "luck": {
-      "count": 4,
-      "last": "2026-12-31T06:23:18+00:00"
+      "count": 5,
+      "last": "2027-01-02T06:11:28+00:00"
     },
     "fear": {
       "count": 3,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "This one's painfully real.",
     "This is literally me.",
     "We've all been there, right?",
     "Here's the thing.",
@@ -154,24 +153,25 @@
     "Guess what I just remembered.",
     "See if you recognize yourself.",
     "Joke of the day, listen up.",
-    "Listen, funny story."
+    "Listen, funny story.",
+    "Come in, have a listen."
   ],
   "recent_outros": [
-    "Come back tomorrow — it gets even funnier, I promise.",
     "Subscribe — there's something new here every single day.",
     "That's how it is. Swing by again tomorrow, same time.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "See you tomorrow, folks. Same place, same time.",
-    "Funny? Hit the heart. Not funny? Still come back tomorrow."
+    "Funny? Hit the heart. Not funny? Still come back tomorrow.",
+    "Come back tomorrow — it gets even funnier, I promise."
   ],
   "recent_adlibs": [
-    "Painfully real. That's just how it goes, every single time.",
-    "And it happens every single time. Absolute classic. Every single time.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
     "Good luck playing after that. Funny and sad at the same time, honestly.",
     "Absolute classic. Sound familiar, right? Yeah, thought so.",
-    "Well, that's just how it goes. Every single time, no exceptions."
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "You know what I mean. And they still say it's just a game.",
+    "Painfully real. That's just how it goes, every single time.",
+    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
+    "Sound familiar, right? Yeah, I thought so. We've all been there."
   ],
   "posts": [
     {
@@ -485,6 +485,14 @@
       "publish_at": "2027-01-02T06:00:00Z",
       "created_at": "2027-01-01T17:11:46+00:00",
       "duration": 56.47
+    },
+    {
+      "joke_id": "rule+luck+team+ammo",
+      "title": "The unwritten rule of every online game 😂 #shorts",
+      "video_id": "gZbtdC7LP28",
+      "publish_at": "2027-01-02T10:00:00Z",
+      "created_at": "2027-01-02T06:11:32+00:00",
+      "duration": 57.93
     }
   ],
   "stats": {
@@ -553,10 +561,10 @@
     }
   },
   "recent_transitions": [
-    "And another one.",
-    "Alright, one more.",
-    "Next up.",
     "Okay, next one.",
-    "And here's something else."
+    "And here's something else.",
+    "And here's a familiar one.",
+    "Alright, one more.",
+    "Moving on."
   ]
 }
