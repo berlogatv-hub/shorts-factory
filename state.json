@@ -41,24 +41,24 @@
       "last": "2026-12-31T17:17:00+00:00"
     },
     "boss": {
-      "count": 4,
-      "last": "2026-12-31T17:17:00+00:00"
+      "count": 5,
+      "last": "2027-01-02T13:23:41+00:00"
     },
     "stream": {
       "count": 4,
       "last": "2027-01-01T14:49:01+00:00"
     },
     "rpg": {
-      "count": 3,
-      "last": "2026-12-31T10:19:58+00:00"
+      "count": 4,
+      "last": "2027-01-02T13:23:41+00:00"
     },
     "team": {
       "count": 6,
       "last": "2027-01-02T06:11:28+00:00"
     },
     "fivemin": {
-      "count": 4,
-      "last": "2026-12-31T17:17:00+00:00"
+      "count": 5,
+      "last": "2027-01-02T13:23:41+00:00"
     },
     "music": {
       "count": 4,
@@ -81,8 +81,8 @@
       "last": "2027-01-02T06:11:28+00:00"
     },
     "bot": {
-      "count": 3,
-      "last": "2026-12-31T13:33:32+00:00"
+      "count": 4,
+      "last": "2027-01-02T13:23:41+00:00"
     },
     "puzzle": {
       "count": 4,
@@ -146,7 +146,6 @@
     }
   },
   "recent_hooks": [
-    "We've all been there, right?",
     "Here's the thing.",
     "Familiar story?",
     "Guess what I just remembered.",
@@ -154,24 +153,25 @@
     "Joke of the day, listen up.",
     "Listen, funny story.",
     "Come in, have a listen.",
-    "This is literally me."
+    "This is literally me.",
+    "Only in games does this happen."
   ],
   "recent_outros": [
-    "That's how it is. Swing by again tomorrow, same time.",
     "Like, subscribe, and I'll tell you the next one tomorrow.",
     "See you tomorrow, folks. Same place, same time.",
     "Funny? Hit the heart. Not funny? Still come back tomorrow.",
     "Come back tomorrow — it gets even funnier, I promise.",
-    "Hit like if that's ever been you, and come back tomorrow."
+    "Hit like if that's ever been you, and come back tomorrow.",
+    "Recognized yourself? Like. Didn't? Like anyway, it still counts."
   ],
   "recent_adlibs": [
-    "Painfully real. That's just how it goes, every single time.",
-    "That's how it is. Nothing ever changes, and honestly, I'm not even surprised.",
-    "Sound familiar, right? Yeah, I thought so. We've all been there.",
-    "That's how it goes. Funny, isn't it? And yet we keep playing.",
     "And that's not even the worst part. But you already know how it ends.",
     "Good luck playing after that. Funny and sad at the same time, honestly.",
-    "Well, that's just how it goes. Every single time, no exceptions."
+    "Well, that's just how it goes. Every single time, no exceptions.",
+    "And it happens every single time. Absolute classic. Every single time.",
+    "Nothing ever changes. And that's not even the worst part of it.",
+    "Sound familiar, right? Yeah, I thought so. We've all been there.",
+    "Absolute classic. Sound familiar, right? Yeah, thought so."
   ],
   "posts": [
     {
@@ -501,6 +501,14 @@
       "publish_at": "2027-01-02T14:00:00Z",
       "created_at": "2027-01-02T10:09:00+00:00",
       "duration": 53.47
+    },
+    {
+      "joke_id": "fivemin+rpg+bot+boss",
+      "title": "Launched the game 'for five minutes' 🎮 #shorts",
+      "video_id": "mKWssIDy9MQ",
+      "publish_at": "2027-01-02T18:00:00Z",
+      "created_at": "2027-01-02T13:23:44+00:00",
+      "duration": 60.63
     }
   ],
   "stats": {
@@ -569,10 +577,10 @@
     }
   },
   "recent_transitions": [
-    "Alright, one more.",
-    "Moving on.",
-    "Next up.",
     "And here's something else.",
-    "Okay, next one."
+    "Okay, next one.",
+    "And another one.",
+    "Here's one more.",
+    "Next up."
   ]
 }
